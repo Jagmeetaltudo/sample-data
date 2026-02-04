@@ -1,0 +1,1001 @@
+quote_id,physician_specialty,state,quote_started,quote_completed,steps_completed,time_spent_minutes,payment_option_viewed,payment_option_selected,drop_off_reason,follow_up_required,quote_date
+TDC-Q-100001,Anesthesiology,IL,True,True,3,17,True,None,,True,2025-12-13
+TDC-Q-100002,Emergency Medicine,CA,True,False,2,8,True,Annual,Follow-up required,True,2025-10-15
+TDC-Q-100003,Anesthesiology,MA,True,False,3,31,False,Annual,Stopped at underwriting questions,True,2025-12-24
+TDC-Q-100004,OB-GYN,IL,False,False,0,0,False,None,Premium uncertainty,True,2025-06-22
+TDC-Q-100005,Emergency Medicine,TX,True,True,4,25,False,Annual,,False,2025-10-02
+TDC-Q-100006,Internal Medicine,IL,True,False,7,26,True,None,Lengthy form,True,2025-12-05
+TDC-Q-100007,Internal Medicine,FL,True,False,2,27,False,Installments,Stopped at payment review,False,2025-03-25
+TDC-Q-100008,Surgery,IL,True,False,7,7,True,None,Stopped at payment review,True,2025-03-25
+TDC-Q-100009,Emergency Medicine,IL,False,False,0,0,False,None,Stopped at payment review,True,2025-12-17
+TDC-Q-100010,Surgery,CA,True,True,4,28,False,Annual,,True,2025-10-18
+TDC-Q-100011,Anesthesiology,NJ,True,True,5,32,True,Installments,,True,2025-05-07
+TDC-Q-100012,Pediatrics,MA,True,False,6,28,False,Annual,Premium uncertainty,False,2025-02-16
+TDC-Q-100013,Surgery,NY,True,True,7,30,True,Installments,,False,2025-11-02
+TDC-Q-100014,Pediatrics,IL,False,False,0,0,False,None,Follow-up required,True,2025-12-15
+TDC-Q-100015,Pediatrics,IL,True,False,7,24,True,Installments,Coverage confusion,True,2025-08-21
+TDC-Q-100016,Anesthesiology,IL,True,False,6,14,True,None,Payment options unclear,True,2025-03-20
+TDC-Q-100017,Pediatrics,CA,True,True,6,23,False,Annual,,True,2025-07-05
+TDC-Q-100018,Internal Medicine,FL,True,True,6,8,True,None,,False,2025-02-05
+TDC-Q-100019,Anesthesiology,NJ,True,True,6,13,False,None,,False,2025-04-19
+TDC-Q-100020,OB-GYN,MA,True,False,7,26,False,None,Coverage confusion,True,2025-05-07
+TDC-Q-100021,OB-GYN,CA,True,True,6,17,True,Annual,,True,2025-12-29
+TDC-Q-100022,Internal Medicine,CA,True,True,4,7,True,Installments,,False,2025-04-20
+TDC-Q-100023,Pediatrics,NJ,True,False,3,33,False,Annual,Lengthy form,True,2025-12-04
+TDC-Q-100024,OB-GYN,MA,False,False,0,0,False,None,Coverage confusion,False,2025-01-28
+TDC-Q-100025,Emergency Medicine,WA,True,True,2,18,True,Annual,,False,2025-03-13
+TDC-Q-100026,Surgery,IL,False,False,0,0,False,None,Coverage confusion,True,2025-02-08
+TDC-Q-100027,Pediatrics,TX,False,False,0,0,False,None,Lengthy form,True,2025-02-17
+TDC-Q-100028,Emergency Medicine,NJ,True,True,5,16,False,Annual,,True,2025-07-14
+TDC-Q-100029,OB-GYN,NJ,True,False,4,30,False,Annual,Premium uncertainty,False,2025-04-22
+TDC-Q-100030,Anesthesiology,CA,True,False,7,23,True,Annual,Follow-up required,False,2025-09-15
+TDC-Q-100031,Pediatrics,TX,True,True,3,7,True,None,,True,2025-07-26
+TDC-Q-100032,Surgery,CA,True,False,6,8,False,None,Follow-up required,False,2025-05-14
+TDC-Q-100033,Anesthesiology,WA,True,False,3,19,False,Annual,Stopped at payment review,False,2025-08-23
+TDC-Q-100034,Internal Medicine,NJ,True,True,6,9,True,None,,True,2025-09-17
+TDC-Q-100035,OB-GYN,TX,True,True,3,26,False,Annual,,False,2025-10-06
+TDC-Q-100036,Anesthesiology,CA,True,False,7,22,True,Annual,Payment options unclear,True,2025-02-24
+TDC-Q-100037,OB-GYN,FL,True,False,7,24,True,None,Stopped at payment review,False,2025-09-16
+TDC-Q-100038,OB-GYN,CA,False,False,0,0,False,None,Lengthy form,False,2025-05-22
+TDC-Q-100039,OB-GYN,NY,True,True,7,19,True,None,,False,2025-10-10
+TDC-Q-100040,Pediatrics,CA,False,False,0,0,False,None,Lengthy form,True,2025-12-20
+TDC-Q-100041,Internal Medicine,WA,True,False,6,12,False,Annual,Lengthy form,False,2025-07-06
+TDC-Q-100042,Surgery,FL,True,False,7,9,False,None,Stopped at underwriting questions,False,2025-11-14
+TDC-Q-100043,Surgery,NY,True,True,5,4,True,None,,False,2025-07-30
+TDC-Q-100044,Surgery,TX,True,False,5,5,False,Annual,Premium uncertainty,False,2025-06-29
+TDC-Q-100045,Surgery,CA,True,True,7,15,False,Installments,,False,2025-02-05
+TDC-Q-100046,Anesthesiology,MA,True,False,7,24,True,Annual,Payment options unclear,True,2025-10-25
+TDC-Q-100047,Internal Medicine,MA,True,True,4,23,False,None,,True,2025-07-17
+TDC-Q-100048,Internal Medicine,MA,True,False,2,15,False,Installments,Lengthy form,False,2025-11-16
+TDC-Q-100049,Internal Medicine,IL,True,False,6,22,False,Installments,Coverage confusion,False,2025-10-11
+TDC-Q-100050,Emergency Medicine,MA,True,True,7,14,False,Installments,,True,2025-06-05
+TDC-Q-100051,Emergency Medicine,WA,True,True,5,31,False,None,,True,2025-09-19
+TDC-Q-100052,Anesthesiology,NY,False,False,0,0,False,None,Stopped at payment review,True,2025-05-26
+TDC-Q-100053,Surgery,IL,True,True,3,15,True,Annual,,True,2025-05-06
+TDC-Q-100054,Pediatrics,TX,False,False,0,0,False,None,Coverage confusion,False,2025-11-19
+TDC-Q-100055,Anesthesiology,MA,True,False,5,28,True,Annual,Stopped at payment review,True,2025-02-24
+TDC-Q-100056,Surgery,NY,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-01-26
+TDC-Q-100057,Emergency Medicine,NY,True,True,5,23,False,None,,False,2025-10-08
+TDC-Q-100058,Surgery,NJ,False,False,0,0,False,None,Coverage confusion,False,2025-05-07
+TDC-Q-100059,Emergency Medicine,FL,True,False,4,31,True,None,Payment options unclear,True,2025-05-20
+TDC-Q-100060,Pediatrics,TX,True,False,3,12,True,Installments,Stopped at payment review,True,2025-12-28
+TDC-Q-100061,Emergency Medicine,MA,True,True,4,32,False,Annual,,True,2025-08-04
+TDC-Q-100062,Pediatrics,CA,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-09-02
+TDC-Q-100063,OB-GYN,MA,True,False,5,17,False,Annual,Payment options unclear,False,2025-09-06
+TDC-Q-100064,OB-GYN,MA,True,False,7,13,False,Annual,Follow-up required,True,2025-07-21
+TDC-Q-100065,Anesthesiology,MA,True,True,3,32,True,Annual,,False,2025-07-14
+TDC-Q-100066,Emergency Medicine,WA,True,True,4,27,False,Installments,,False,2025-02-11
+TDC-Q-100067,Internal Medicine,CA,False,False,0,0,False,None,Payment options unclear,True,2025-11-29
+TDC-Q-100068,Internal Medicine,CA,True,False,3,15,True,None,Premium uncertainty,True,2025-03-06
+TDC-Q-100069,Anesthesiology,TX,False,False,0,0,False,None,Follow-up required,True,2025-08-27
+TDC-Q-100070,Surgery,TX,True,False,3,22,True,None,Lengthy form,False,2025-10-22
+TDC-Q-100071,Emergency Medicine,FL,False,False,0,0,False,None,Lengthy form,True,2025-02-22
+TDC-Q-100072,Pediatrics,TX,True,False,6,5,False,None,Coverage confusion,False,2025-02-05
+TDC-Q-100073,Emergency Medicine,NJ,True,True,2,30,False,None,,False,2025-12-29
+TDC-Q-100074,Surgery,IL,True,False,6,33,False,Installments,Stopped at underwriting questions,False,2025-06-15
+TDC-Q-100075,OB-GYN,NJ,True,True,3,32,False,Installments,,True,2025-09-11
+TDC-Q-100076,Emergency Medicine,FL,True,True,4,19,False,Installments,,False,2025-10-12
+TDC-Q-100077,Surgery,TX,True,False,3,29,False,None,Stopped at underwriting questions,True,2025-12-20
+TDC-Q-100078,Anesthesiology,NJ,False,False,0,0,False,None,Coverage confusion,True,2025-02-17
+TDC-Q-100079,Emergency Medicine,FL,True,True,4,26,False,None,,False,2025-08-06
+TDC-Q-100080,Anesthesiology,NJ,True,False,4,22,False,Annual,Lengthy form,True,2025-06-11
+TDC-Q-100081,Pediatrics,NY,True,False,3,16,False,Installments,Stopped at payment review,False,2025-02-21
+TDC-Q-100082,Surgery,WA,True,False,3,22,True,None,Follow-up required,True,2025-05-21
+TDC-Q-100083,Pediatrics,IL,True,True,7,11,False,Annual,,True,2025-10-21
+TDC-Q-100084,Emergency Medicine,NJ,True,False,4,14,True,Installments,Stopped at underwriting questions,False,2025-02-28
+TDC-Q-100085,Emergency Medicine,TX,True,False,6,6,True,Annual,Stopped at underwriting questions,False,2025-02-13
+TDC-Q-100086,Pediatrics,MA,True,True,6,17,False,Installments,,False,2025-06-02
+TDC-Q-100087,OB-GYN,CA,False,False,0,0,False,None,Follow-up required,True,2025-04-17
+TDC-Q-100088,Anesthesiology,TX,True,False,3,18,True,None,Lengthy form,True,2025-01-02
+TDC-Q-100089,Emergency Medicine,NJ,False,False,0,0,False,None,Payment options unclear,True,2025-04-29
+TDC-Q-100090,OB-GYN,NJ,True,False,2,17,False,None,Follow-up required,True,2025-08-06
+TDC-Q-100091,Surgery,NY,True,False,4,12,True,Annual,Premium uncertainty,False,2025-11-01
+TDC-Q-100092,Internal Medicine,NJ,True,False,7,22,False,Installments,Follow-up required,False,2025-08-13
+TDC-Q-100093,Internal Medicine,MA,True,False,7,23,False,Annual,Lengthy form,True,2025-12-12
+TDC-Q-100094,OB-GYN,CA,True,False,3,33,False,Installments,Premium uncertainty,False,2025-11-22
+TDC-Q-100095,Internal Medicine,NJ,False,False,0,0,False,None,Payment options unclear,False,2025-06-20
+TDC-Q-100096,Internal Medicine,NY,True,False,4,29,False,Installments,Stopped at payment review,False,2025-10-09
+TDC-Q-100097,Internal Medicine,WA,True,False,4,23,True,Installments,Stopped at underwriting questions,True,2025-12-03
+TDC-Q-100098,Emergency Medicine,CA,False,False,0,0,False,None,Premium uncertainty,False,2025-11-15
+TDC-Q-100099,Anesthesiology,NJ,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-04-15
+TDC-Q-100100,Surgery,IL,True,False,5,34,True,Annual,Stopped at payment review,True,2025-12-30
+TDC-Q-100101,Pediatrics,CA,True,False,6,29,True,Annual,Stopped at underwriting questions,True,2025-08-25
+TDC-Q-100102,Surgery,NJ,True,False,7,21,False,Installments,Stopped at underwriting questions,False,2025-08-30
+TDC-Q-100103,Pediatrics,NY,True,False,5,15,True,Annual,Payment options unclear,False,2025-06-24
+TDC-Q-100104,OB-GYN,IL,True,True,6,34,True,Installments,,False,2025-06-26
+TDC-Q-100105,Pediatrics,MA,True,False,5,23,True,None,Premium uncertainty,False,2025-04-30
+TDC-Q-100106,Internal Medicine,WA,False,False,0,0,False,None,Stopped at payment review,False,2025-12-28
+TDC-Q-100107,Emergency Medicine,NY,False,False,0,0,False,None,Coverage confusion,True,2025-03-06
+TDC-Q-100108,Emergency Medicine,TX,True,True,6,32,True,None,,True,2025-07-29
+TDC-Q-100109,Emergency Medicine,IL,True,True,4,28,True,Installments,,False,2025-06-12
+TDC-Q-100110,Pediatrics,CA,False,False,0,0,False,None,Follow-up required,True,2025-05-01
+TDC-Q-100111,Anesthesiology,TX,True,True,5,9,True,Installments,,True,2025-12-22
+TDC-Q-100112,Internal Medicine,WA,True,True,2,21,False,Installments,,False,2025-03-16
+TDC-Q-100113,Emergency Medicine,NY,True,False,3,14,True,None,Stopped at underwriting questions,False,2025-11-14
+TDC-Q-100114,Pediatrics,NY,True,False,3,32,False,Installments,Payment options unclear,True,2025-08-27
+TDC-Q-100115,Pediatrics,NY,True,False,2,31,False,None,Payment options unclear,False,2025-12-20
+TDC-Q-100116,OB-GYN,FL,True,False,5,33,True,Annual,Coverage confusion,False,2025-10-22
+TDC-Q-100117,OB-GYN,CA,True,False,7,28,False,Annual,Follow-up required,True,2025-11-07
+TDC-Q-100118,OB-GYN,FL,False,False,0,0,False,None,Follow-up required,False,2025-04-23
+TDC-Q-100119,OB-GYN,NY,True,False,7,9,True,Installments,Stopped at underwriting questions,False,2025-01-18
+TDC-Q-100120,Surgery,TX,True,False,4,23,False,Annual,Premium uncertainty,True,2025-10-04
+TDC-Q-100121,Pediatrics,IL,True,False,3,19,False,Installments,Stopped at payment review,False,2025-02-28
+TDC-Q-100122,Internal Medicine,NY,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-12-13
+TDC-Q-100123,Pediatrics,WA,False,False,0,0,False,None,Lengthy form,False,2025-01-08
+TDC-Q-100124,Internal Medicine,NJ,True,False,4,19,False,None,Payment options unclear,True,2025-12-12
+TDC-Q-100125,Internal Medicine,WA,True,False,6,17,True,None,Stopped at underwriting questions,False,2025-12-25
+TDC-Q-100126,Emergency Medicine,TX,True,False,3,5,True,Installments,Coverage confusion,True,2025-02-19
+TDC-Q-100127,Surgery,MA,True,False,5,26,False,None,Stopped at payment review,True,2025-08-01
+TDC-Q-100128,Pediatrics,MA,True,False,4,5,False,Annual,Coverage confusion,False,2025-05-01
+TDC-Q-100129,Anesthesiology,WA,True,True,6,25,True,Installments,,False,2025-04-08
+TDC-Q-100130,Internal Medicine,FL,True,False,7,4,True,Installments,Premium uncertainty,True,2025-10-17
+TDC-Q-100131,Pediatrics,FL,True,True,6,16,True,Installments,,True,2025-11-02
+TDC-Q-100132,Surgery,NY,True,False,6,19,True,Annual,Stopped at payment review,True,2025-03-09
+TDC-Q-100133,Surgery,WA,True,False,2,14,False,Annual,Premium uncertainty,False,2025-09-27
+TDC-Q-100134,Internal Medicine,NJ,True,False,5,26,True,Installments,Follow-up required,True,2025-11-11
+TDC-Q-100135,Anesthesiology,IL,True,False,5,4,True,Installments,Stopped at underwriting questions,False,2025-08-07
+TDC-Q-100136,Anesthesiology,NJ,True,False,2,8,False,None,Premium uncertainty,True,2025-03-06
+TDC-Q-100137,Anesthesiology,WA,True,False,5,21,False,None,Follow-up required,False,2025-02-20
+TDC-Q-100138,Anesthesiology,FL,True,False,5,31,True,Installments,Payment options unclear,False,2025-07-24
+TDC-Q-100139,Anesthesiology,TX,False,False,0,0,False,None,Payment options unclear,False,2025-06-10
+TDC-Q-100140,Surgery,NJ,True,False,2,8,True,Annual,Coverage confusion,True,2025-07-10
+TDC-Q-100141,Internal Medicine,WA,True,False,7,10,False,Installments,Stopped at underwriting questions,False,2025-01-27
+TDC-Q-100142,OB-GYN,WA,True,False,2,35,True,Annual,Stopped at payment review,False,2025-04-25
+TDC-Q-100143,Pediatrics,WA,True,False,2,20,True,Installments,Stopped at underwriting questions,True,2025-11-08
+TDC-Q-100144,Surgery,IL,True,True,7,22,False,Installments,,True,2025-04-03
+TDC-Q-100145,Anesthesiology,MA,True,False,2,12,True,Annual,Stopped at payment review,True,2025-07-12
+TDC-Q-100146,Emergency Medicine,WA,False,False,0,0,False,None,Premium uncertainty,False,2025-06-09
+TDC-Q-100147,Pediatrics,TX,True,False,2,12,True,None,Lengthy form,True,2025-05-20
+TDC-Q-100148,Anesthesiology,MA,False,False,0,0,False,None,Coverage confusion,False,2025-08-01
+TDC-Q-100149,Pediatrics,TX,True,True,4,30,True,Installments,,False,2025-09-27
+TDC-Q-100150,Surgery,MA,True,True,6,6,True,Annual,,False,2025-04-19
+TDC-Q-100151,OB-GYN,WA,True,False,2,3,False,None,Coverage confusion,True,2025-03-08
+TDC-Q-100152,Pediatrics,FL,False,False,0,0,False,None,Follow-up required,False,2025-02-06
+TDC-Q-100153,Anesthesiology,CA,False,False,0,0,False,None,Coverage confusion,True,2025-08-24
+TDC-Q-100154,Pediatrics,MA,True,False,6,28,False,Installments,Lengthy form,False,2025-01-11
+TDC-Q-100155,Pediatrics,NJ,True,True,7,26,True,Installments,,True,2025-05-05
+TDC-Q-100156,Pediatrics,MA,False,False,0,0,False,None,Follow-up required,True,2025-07-22
+TDC-Q-100157,OB-GYN,FL,True,False,4,13,True,None,Stopped at payment review,True,2025-09-29
+TDC-Q-100158,OB-GYN,NY,True,False,3,9,True,Installments,Premium uncertainty,True,2025-11-05
+TDC-Q-100159,Internal Medicine,NY,True,False,7,34,False,None,Stopped at underwriting questions,False,2025-12-15
+TDC-Q-100160,OB-GYN,NY,True,False,5,7,False,Installments,Stopped at payment review,False,2025-05-21
+TDC-Q-100161,Pediatrics,TX,True,False,4,32,False,Annual,Lengthy form,False,2025-05-27
+TDC-Q-100162,Internal Medicine,MA,True,False,5,5,False,None,Stopped at payment review,True,2025-06-14
+TDC-Q-100163,Pediatrics,NY,False,False,0,0,False,None,Lengthy form,False,2025-02-22
+TDC-Q-100164,Internal Medicine,NY,True,False,2,18,False,Installments,Follow-up required,True,2025-07-06
+TDC-Q-100165,Emergency Medicine,MA,True,False,4,6,False,Annual,Payment options unclear,True,2025-10-13
+TDC-Q-100166,OB-GYN,IL,False,False,0,0,False,None,Stopped at payment review,True,2025-06-20
+TDC-Q-100167,Anesthesiology,NY,True,False,4,22,False,Annual,Follow-up required,True,2025-06-08
+TDC-Q-100168,Anesthesiology,WA,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-12-10
+TDC-Q-100169,Anesthesiology,MA,True,False,6,26,True,Installments,Payment options unclear,True,2025-04-20
+TDC-Q-100170,Surgery,FL,True,False,3,12,True,Installments,Stopped at underwriting questions,True,2025-09-17
+TDC-Q-100171,OB-GYN,NY,True,False,6,27,True,Annual,Premium uncertainty,True,2025-08-13
+TDC-Q-100172,OB-GYN,FL,True,False,5,21,False,Annual,Follow-up required,True,2025-06-08
+TDC-Q-100173,Surgery,WA,False,False,0,0,False,None,Stopped at payment review,False,2025-08-25
+TDC-Q-100174,Pediatrics,MA,True,False,3,15,True,Installments,Lengthy form,False,2025-07-10
+TDC-Q-100175,Pediatrics,TX,True,False,4,8,True,Installments,Coverage confusion,True,2025-08-12
+TDC-Q-100176,Emergency Medicine,WA,True,True,2,29,True,Installments,,False,2025-05-01
+TDC-Q-100177,Internal Medicine,WA,False,False,0,0,False,None,Premium uncertainty,True,2025-06-13
+TDC-Q-100178,Anesthesiology,WA,True,False,3,11,True,Installments,Stopped at underwriting questions,False,2025-12-23
+TDC-Q-100179,Emergency Medicine,NJ,True,False,6,3,True,Annual,Payment options unclear,True,2025-03-18
+TDC-Q-100180,Internal Medicine,IL,False,False,0,0,False,None,Premium uncertainty,False,2025-03-04
+TDC-Q-100181,Emergency Medicine,NJ,True,True,2,10,False,None,,True,2025-11-20
+TDC-Q-100182,Surgery,IL,True,False,5,3,False,Annual,Follow-up required,False,2025-04-06
+TDC-Q-100183,OB-GYN,TX,True,False,6,35,True,Installments,Stopped at underwriting questions,False,2025-01-23
+TDC-Q-100184,OB-GYN,IL,False,False,0,0,False,None,Stopped at payment review,True,2025-07-02
+TDC-Q-100185,Surgery,TX,True,False,6,24,True,Annual,Payment options unclear,False,2025-11-26
+TDC-Q-100186,Emergency Medicine,NJ,True,False,7,14,True,Annual,Stopped at payment review,False,2025-01-19
+TDC-Q-100187,Internal Medicine,FL,True,True,2,23,False,None,,False,2025-10-06
+TDC-Q-100188,OB-GYN,CA,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-05-27
+TDC-Q-100189,Anesthesiology,WA,True,True,4,10,False,Installments,,False,2025-08-14
+TDC-Q-100190,OB-GYN,NY,False,False,0,0,False,None,Coverage confusion,False,2025-07-08
+TDC-Q-100191,Anesthesiology,MA,True,True,2,30,True,None,,False,2025-06-14
+TDC-Q-100192,OB-GYN,IL,True,True,4,31,False,Annual,,False,2025-06-29
+TDC-Q-100193,Internal Medicine,WA,False,False,0,0,False,None,Follow-up required,False,2025-05-21
+TDC-Q-100194,Anesthesiology,MA,True,True,4,35,True,Annual,,True,2025-11-08
+TDC-Q-100195,Internal Medicine,NY,False,False,0,0,False,None,Lengthy form,True,2025-11-27
+TDC-Q-100196,Emergency Medicine,CA,True,False,6,12,False,Installments,Payment options unclear,False,2025-02-09
+TDC-Q-100197,OB-GYN,MA,True,False,4,20,True,Annual,Lengthy form,True,2025-09-13
+TDC-Q-100198,Pediatrics,TX,False,False,0,0,False,None,Payment options unclear,False,2025-12-27
+TDC-Q-100199,Surgery,IL,False,False,0,0,False,None,Stopped at payment review,False,2025-04-13
+TDC-Q-100200,Internal Medicine,NJ,True,True,3,31,True,None,,False,2025-12-08
+TDC-Q-100201,Internal Medicine,IL,True,False,4,13,True,Installments,Follow-up required,True,2025-03-04
+TDC-Q-100202,Surgery,NJ,True,True,2,26,False,Installments,,True,2025-11-10
+TDC-Q-100203,OB-GYN,MA,True,True,7,33,False,Installments,,True,2025-03-06
+TDC-Q-100204,Internal Medicine,NJ,True,False,5,25,True,None,Stopped at payment review,True,2025-03-08
+TDC-Q-100205,Pediatrics,CA,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-09-23
+TDC-Q-100206,Surgery,NY,True,False,4,17,False,None,Payment options unclear,True,2025-05-09
+TDC-Q-100207,Pediatrics,IL,True,False,3,22,True,None,Stopped at payment review,True,2025-10-31
+TDC-Q-100208,Anesthesiology,WA,True,True,6,5,True,Annual,,True,2025-11-25
+TDC-Q-100209,Surgery,MA,True,False,6,4,False,None,Follow-up required,False,2025-11-25
+TDC-Q-100210,Surgery,MA,True,False,4,32,True,None,Lengthy form,True,2025-08-14
+TDC-Q-100211,Emergency Medicine,NJ,False,False,0,0,False,None,Premium uncertainty,False,2025-11-07
+TDC-Q-100212,Anesthesiology,WA,True,False,7,25,False,Annual,Stopped at underwriting questions,False,2025-09-21
+TDC-Q-100213,Surgery,NJ,True,False,2,20,False,Annual,Premium uncertainty,True,2025-01-26
+TDC-Q-100214,Pediatrics,MA,True,False,3,13,False,None,Stopped at payment review,False,2025-04-08
+TDC-Q-100215,Pediatrics,NJ,True,False,5,22,False,Annual,Lengthy form,False,2025-09-16
+TDC-Q-100216,Surgery,FL,False,False,0,0,False,None,Follow-up required,False,2025-01-25
+TDC-Q-100217,Emergency Medicine,NJ,True,False,4,3,True,Installments,Premium uncertainty,False,2025-07-07
+TDC-Q-100218,OB-GYN,CA,False,False,0,0,False,None,Coverage confusion,True,2025-10-19
+TDC-Q-100219,Pediatrics,IL,True,False,2,27,False,None,Payment options unclear,True,2025-03-07
+TDC-Q-100220,OB-GYN,WA,True,False,6,26,True,Annual,Follow-up required,False,2025-09-14
+TDC-Q-100221,Internal Medicine,NY,True,True,7,24,False,None,,False,2025-03-18
+TDC-Q-100222,Pediatrics,WA,True,False,3,28,False,None,Payment options unclear,False,2025-12-29
+TDC-Q-100223,Internal Medicine,WA,True,False,4,10,False,None,Payment options unclear,True,2025-11-02
+TDC-Q-100224,OB-GYN,FL,False,False,0,0,False,None,Stopped at payment review,True,2025-10-26
+TDC-Q-100225,Surgery,MA,False,False,0,0,False,None,Premium uncertainty,True,2025-01-17
+TDC-Q-100226,Internal Medicine,NJ,True,True,4,29,True,Installments,,True,2025-07-30
+TDC-Q-100227,Anesthesiology,CA,False,False,0,0,False,None,Stopped at payment review,True,2025-09-23
+TDC-Q-100228,OB-GYN,NJ,True,False,6,27,False,Annual,Coverage confusion,False,2025-10-07
+TDC-Q-100229,Anesthesiology,IL,True,False,6,33,True,Annual,Payment options unclear,False,2025-04-26
+TDC-Q-100230,Anesthesiology,FL,True,False,7,34,False,Installments,Payment options unclear,False,2025-05-28
+TDC-Q-100231,Anesthesiology,MA,True,False,5,25,True,Installments,Lengthy form,False,2026-01-01
+TDC-Q-100232,Emergency Medicine,IL,True,False,7,33,True,Annual,Stopped at underwriting questions,False,2025-10-15
+TDC-Q-100233,Internal Medicine,FL,True,True,3,6,True,None,,True,2025-01-27
+TDC-Q-100234,OB-GYN,NJ,True,False,2,11,True,None,Premium uncertainty,False,2025-12-01
+TDC-Q-100235,Emergency Medicine,FL,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-06-14
+TDC-Q-100236,Internal Medicine,TX,True,False,7,17,True,Annual,Coverage confusion,True,2025-01-19
+TDC-Q-100237,Emergency Medicine,NY,False,False,0,0,False,None,Stopped at payment review,False,2025-01-20
+TDC-Q-100238,Pediatrics,TX,True,False,4,21,False,None,Follow-up required,False,2025-03-10
+TDC-Q-100239,OB-GYN,FL,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-06-19
+TDC-Q-100240,Emergency Medicine,IL,True,False,7,14,True,None,Payment options unclear,False,2025-10-18
+TDC-Q-100241,Pediatrics,MA,True,True,5,35,False,Annual,,False,2025-12-09
+TDC-Q-100242,Surgery,NJ,True,True,4,18,True,Installments,,False,2025-05-01
+TDC-Q-100243,OB-GYN,WA,False,False,0,0,False,None,Payment options unclear,True,2025-05-14
+TDC-Q-100244,Surgery,CA,True,False,7,10,False,Installments,Premium uncertainty,False,2025-12-18
+TDC-Q-100245,Internal Medicine,IL,True,False,4,17,True,Annual,Coverage confusion,True,2025-08-21
+TDC-Q-100246,Anesthesiology,NJ,True,False,6,16,True,None,Stopped at underwriting questions,True,2025-09-27
+TDC-Q-100247,Pediatrics,WA,False,False,0,0,False,None,Lengthy form,True,2025-02-01
+TDC-Q-100248,Pediatrics,NY,True,False,3,23,False,Annual,Stopped at payment review,True,2025-10-26
+TDC-Q-100249,Internal Medicine,NJ,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-08-21
+TDC-Q-100250,Emergency Medicine,NJ,True,False,6,6,False,None,Stopped at underwriting questions,False,2025-01-12
+TDC-Q-100251,OB-GYN,CA,False,False,0,0,False,None,Stopped at payment review,True,2025-10-24
+TDC-Q-100252,Emergency Medicine,WA,True,True,7,7,True,Annual,,False,2025-01-17
+TDC-Q-100253,Surgery,NY,True,False,7,29,False,Installments,Coverage confusion,False,2025-07-12
+TDC-Q-100254,Anesthesiology,NY,True,False,7,25,True,Annual,Follow-up required,False,2025-09-28
+TDC-Q-100255,Surgery,CA,True,False,2,22,False,None,Stopped at payment review,False,2025-09-30
+TDC-Q-100256,Surgery,FL,False,False,0,0,False,None,Coverage confusion,False,2025-03-21
+TDC-Q-100257,Anesthesiology,TX,True,True,2,29,True,Annual,,True,2025-02-04
+TDC-Q-100258,Internal Medicine,NJ,True,False,6,6,True,None,Lengthy form,False,2025-08-13
+TDC-Q-100259,Surgery,CA,True,False,3,35,False,Annual,Stopped at underwriting questions,False,2025-10-23
+TDC-Q-100260,OB-GYN,NY,True,True,7,17,False,Installments,,False,2025-02-01
+TDC-Q-100261,Anesthesiology,MA,True,False,6,34,True,Installments,Stopped at payment review,False,2025-09-26
+TDC-Q-100262,Emergency Medicine,MA,True,False,3,22,False,Annual,Stopped at underwriting questions,False,2025-05-04
+TDC-Q-100263,Anesthesiology,NY,True,False,5,6,False,Installments,Follow-up required,True,2025-07-18
+TDC-Q-100264,Surgery,WA,True,False,7,8,False,Installments,Lengthy form,True,2025-01-27
+TDC-Q-100265,Anesthesiology,CA,True,False,2,15,True,Installments,Premium uncertainty,False,2025-06-05
+TDC-Q-100266,Surgery,TX,True,True,7,33,True,None,,True,2025-07-23
+TDC-Q-100267,OB-GYN,IL,True,False,5,32,False,Installments,Payment options unclear,False,2025-09-20
+TDC-Q-100268,Emergency Medicine,TX,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-06-13
+TDC-Q-100269,OB-GYN,MA,True,False,2,17,True,Annual,Payment options unclear,False,2025-06-01
+TDC-Q-100270,OB-GYN,FL,True,True,5,18,False,None,,False,2025-05-12
+TDC-Q-100271,Anesthesiology,NJ,False,False,0,0,False,None,Coverage confusion,True,2025-06-30
+TDC-Q-100272,Anesthesiology,NJ,True,True,3,6,True,Annual,,True,2025-01-04
+TDC-Q-100273,Surgery,FL,False,False,0,0,False,None,Lengthy form,True,2025-01-05
+TDC-Q-100274,Emergency Medicine,WA,True,False,2,33,False,Annual,Lengthy form,False,2025-01-07
+TDC-Q-100275,Anesthesiology,IL,True,False,6,21,True,None,Stopped at underwriting questions,False,2025-04-02
+TDC-Q-100276,Pediatrics,NY,True,True,3,15,False,Installments,,False,2025-07-23
+TDC-Q-100277,Emergency Medicine,NJ,True,False,6,18,True,Installments,Stopped at payment review,True,2025-12-01
+TDC-Q-100278,Emergency Medicine,MA,True,True,5,33,True,None,,True,2025-12-26
+TDC-Q-100279,Emergency Medicine,MA,True,True,7,24,True,None,,True,2025-04-28
+TDC-Q-100280,Pediatrics,NJ,True,False,4,5,True,None,Payment options unclear,True,2025-04-02
+TDC-Q-100281,Surgery,NY,True,True,7,28,True,Installments,,True,2025-10-16
+TDC-Q-100282,Emergency Medicine,WA,True,False,5,11,True,None,Stopped at payment review,False,2025-01-28
+TDC-Q-100283,Surgery,TX,True,False,4,28,False,Annual,Stopped at payment review,False,2025-08-19
+TDC-Q-100284,Surgery,WA,False,False,0,0,False,None,Follow-up required,False,2025-08-10
+TDC-Q-100285,Pediatrics,MA,True,False,2,21,True,None,Lengthy form,True,2025-05-18
+TDC-Q-100286,Anesthesiology,NY,True,False,7,27,False,Installments,Lengthy form,True,2025-01-03
+TDC-Q-100287,OB-GYN,IL,True,False,2,11,True,Annual,Coverage confusion,False,2025-10-13
+TDC-Q-100288,Internal Medicine,CA,False,False,0,0,False,None,Lengthy form,False,2025-10-11
+TDC-Q-100289,Pediatrics,WA,True,False,5,3,False,Installments,Coverage confusion,True,2025-10-14
+TDC-Q-100290,Pediatrics,NY,True,False,7,27,True,Annual,Payment options unclear,False,2025-05-18
+TDC-Q-100291,Surgery,TX,False,False,0,0,False,None,Premium uncertainty,False,2025-05-22
+TDC-Q-100292,OB-GYN,NJ,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-07-04
+TDC-Q-100293,Anesthesiology,NJ,True,True,6,15,False,Annual,,True,2025-06-05
+TDC-Q-100294,OB-GYN,MA,True,False,4,31,False,Installments,Stopped at underwriting questions,True,2025-06-03
+TDC-Q-100295,Anesthesiology,FL,True,False,5,23,True,Installments,Payment options unclear,False,2025-12-22
+TDC-Q-100296,Pediatrics,FL,False,False,0,0,False,None,Payment options unclear,False,2025-05-24
+TDC-Q-100297,OB-GYN,TX,False,False,0,0,False,None,Follow-up required,True,2025-10-31
+TDC-Q-100298,Pediatrics,CA,True,False,7,32,True,Installments,Stopped at underwriting questions,False,2025-12-21
+TDC-Q-100299,Anesthesiology,NJ,True,False,3,22,True,Installments,Stopped at payment review,True,2025-08-05
+TDC-Q-100300,Internal Medicine,NJ,False,False,0,0,False,None,Follow-up required,False,2025-10-26
+TDC-Q-100301,Pediatrics,MA,False,False,0,0,False,None,Follow-up required,True,2025-07-04
+TDC-Q-100302,Surgery,WA,True,True,3,5,False,Installments,,False,2025-02-24
+TDC-Q-100303,OB-GYN,FL,True,True,6,17,False,Installments,,False,2025-08-26
+TDC-Q-100304,Internal Medicine,NJ,True,False,2,21,False,Annual,Lengthy form,True,2025-06-28
+TDC-Q-100305,Emergency Medicine,FL,True,False,6,33,False,Installments,Lengthy form,False,2025-12-23
+TDC-Q-100306,OB-GYN,TX,False,False,0,0,False,None,Payment options unclear,True,2025-12-30
+TDC-Q-100307,OB-GYN,TX,True,True,7,13,True,None,,True,2025-10-10
+TDC-Q-100308,Pediatrics,MA,True,False,5,17,False,None,Premium uncertainty,True,2025-11-24
+TDC-Q-100309,Emergency Medicine,CA,False,False,0,0,False,None,Stopped at payment review,True,2025-08-19
+TDC-Q-100310,Emergency Medicine,CA,False,False,0,0,False,None,Stopped at payment review,True,2025-04-16
+TDC-Q-100311,Internal Medicine,TX,True,False,6,14,False,Installments,Premium uncertainty,False,2025-02-28
+TDC-Q-100312,Emergency Medicine,WA,True,False,6,27,False,None,Lengthy form,False,2025-06-30
+TDC-Q-100313,Pediatrics,NY,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-11-11
+TDC-Q-100314,Surgery,WA,True,False,2,18,False,Annual,Premium uncertainty,False,2025-12-22
+TDC-Q-100315,Emergency Medicine,MA,True,False,6,11,False,Installments,Premium uncertainty,False,2025-11-22
+TDC-Q-100316,Surgery,NJ,True,False,4,11,True,Installments,Stopped at underwriting questions,False,2025-11-14
+TDC-Q-100317,Internal Medicine,NJ,True,False,3,15,False,None,Follow-up required,False,2025-07-29
+TDC-Q-100318,Emergency Medicine,NJ,False,False,0,0,False,None,Coverage confusion,True,2025-02-12
+TDC-Q-100319,OB-GYN,CA,True,True,4,17,False,Annual,,False,2025-10-17
+TDC-Q-100320,Pediatrics,TX,False,False,0,0,False,None,Follow-up required,True,2025-05-18
+TDC-Q-100321,Internal Medicine,NJ,True,False,6,16,False,Annual,Stopped at payment review,True,2025-06-02
+TDC-Q-100322,OB-GYN,WA,True,False,2,31,True,Annual,Premium uncertainty,False,2025-12-30
+TDC-Q-100323,Surgery,NY,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-04-16
+TDC-Q-100324,OB-GYN,IL,True,False,6,13,False,None,Payment options unclear,False,2025-10-21
+TDC-Q-100325,Anesthesiology,TX,True,False,3,29,True,Installments,Stopped at underwriting questions,True,2025-12-26
+TDC-Q-100326,Surgery,WA,True,True,3,28,False,Annual,,False,2025-11-18
+TDC-Q-100327,Emergency Medicine,NJ,False,False,0,0,False,None,Lengthy form,True,2025-07-26
+TDC-Q-100328,OB-GYN,NJ,True,False,5,23,True,None,Lengthy form,False,2025-11-22
+TDC-Q-100329,Pediatrics,MA,True,True,3,30,True,Installments,,False,2025-06-15
+TDC-Q-100330,Pediatrics,NY,True,False,6,34,False,None,Stopped at underwriting questions,True,2025-01-24
+TDC-Q-100331,Emergency Medicine,CA,True,False,2,13,False,Installments,Lengthy form,False,2025-04-14
+TDC-Q-100332,OB-GYN,NY,True,False,4,8,False,Installments,Lengthy form,False,2025-12-07
+TDC-Q-100333,Emergency Medicine,IL,True,True,7,17,False,None,,True,2025-12-27
+TDC-Q-100334,Surgery,NJ,True,True,2,11,True,None,,False,2025-01-05
+TDC-Q-100335,OB-GYN,TX,True,False,5,11,False,Annual,Premium uncertainty,False,2025-02-15
+TDC-Q-100336,OB-GYN,WA,True,True,4,11,False,Annual,,True,2025-02-05
+TDC-Q-100337,Anesthesiology,NY,True,False,5,25,True,None,Stopped at payment review,True,2025-07-30
+TDC-Q-100338,Surgery,TX,False,False,0,0,False,None,Lengthy form,True,2025-03-05
+TDC-Q-100339,OB-GYN,MA,False,False,0,0,False,None,Payment options unclear,True,2025-05-07
+TDC-Q-100340,Internal Medicine,FL,True,False,6,21,True,None,Payment options unclear,True,2025-09-23
+TDC-Q-100341,Emergency Medicine,IL,True,False,7,6,True,Installments,Coverage confusion,True,2025-05-04
+TDC-Q-100342,Anesthesiology,TX,False,False,0,0,False,None,Follow-up required,True,2025-07-04
+TDC-Q-100343,Emergency Medicine,MA,True,True,4,14,False,Annual,,True,2025-10-28
+TDC-Q-100344,OB-GYN,FL,True,True,2,6,False,None,,False,2025-11-18
+TDC-Q-100345,Emergency Medicine,MA,False,False,0,0,False,None,Lengthy form,True,2025-05-23
+TDC-Q-100346,Internal Medicine,FL,True,False,3,23,False,None,Stopped at payment review,True,2025-06-08
+TDC-Q-100347,Anesthesiology,FL,False,False,0,0,False,None,Lengthy form,True,2025-02-14
+TDC-Q-100348,Internal Medicine,NJ,False,False,0,0,False,None,Follow-up required,True,2025-06-08
+TDC-Q-100349,Internal Medicine,NY,True,True,7,3,True,Installments,,False,2025-09-25
+TDC-Q-100350,OB-GYN,NY,True,True,7,20,True,Annual,,False,2025-08-08
+TDC-Q-100351,Internal Medicine,IL,True,False,7,7,False,Installments,Follow-up required,False,2025-01-29
+TDC-Q-100352,Pediatrics,NY,False,False,0,0,False,None,Payment options unclear,True,2025-05-11
+TDC-Q-100353,Anesthesiology,TX,True,False,3,35,True,Annual,Stopped at underwriting questions,True,2025-05-06
+TDC-Q-100354,OB-GYN,MA,True,False,3,14,True,None,Stopped at underwriting questions,False,2025-04-25
+TDC-Q-100355,Emergency Medicine,WA,True,True,4,7,False,Annual,,True,2025-04-02
+TDC-Q-100356,Internal Medicine,MA,True,False,2,32,False,Installments,Payment options unclear,True,2025-10-11
+TDC-Q-100357,Internal Medicine,WA,False,False,0,0,False,None,Premium uncertainty,False,2025-10-16
+TDC-Q-100358,Pediatrics,FL,True,False,5,26,False,Annual,Stopped at payment review,True,2025-03-19
+TDC-Q-100359,Internal Medicine,FL,True,False,6,25,True,Installments,Lengthy form,False,2025-06-07
+TDC-Q-100360,Pediatrics,FL,True,True,5,34,True,Annual,,False,2025-02-17
+TDC-Q-100361,Pediatrics,MA,True,True,7,26,False,None,,True,2025-10-25
+TDC-Q-100362,Surgery,MA,True,False,2,6,False,None,Premium uncertainty,True,2025-05-30
+TDC-Q-100363,Emergency Medicine,WA,True,False,4,31,False,Annual,Lengthy form,True,2025-03-11
+TDC-Q-100364,Internal Medicine,NY,True,True,5,32,False,Installments,,True,2025-10-02
+TDC-Q-100365,Emergency Medicine,IL,True,True,5,19,True,Annual,,True,2025-12-18
+TDC-Q-100366,Anesthesiology,CA,True,False,3,23,True,Annual,Stopped at payment review,True,2025-07-02
+TDC-Q-100367,Pediatrics,CA,False,False,0,0,False,None,Stopped at payment review,False,2025-05-14
+TDC-Q-100368,Emergency Medicine,NJ,True,True,6,18,True,Installments,,True,2025-03-13
+TDC-Q-100369,Internal Medicine,FL,True,True,3,15,False,Installments,,True,2025-10-26
+TDC-Q-100370,Internal Medicine,TX,True,True,3,31,True,Annual,,False,2025-03-04
+TDC-Q-100371,Internal Medicine,NY,True,False,6,30,False,Installments,Lengthy form,False,2025-12-16
+TDC-Q-100372,Surgery,WA,False,False,0,0,False,None,Premium uncertainty,True,2025-05-21
+TDC-Q-100373,Surgery,CA,True,False,6,18,False,Installments,Coverage confusion,False,2025-02-01
+TDC-Q-100374,Emergency Medicine,NY,True,False,5,15,True,None,Stopped at underwriting questions,True,2025-07-15
+TDC-Q-100375,Pediatrics,NJ,True,False,4,35,False,Installments,Payment options unclear,True,2025-01-14
+TDC-Q-100376,Surgery,CA,True,False,4,6,False,None,Payment options unclear,True,2025-03-23
+TDC-Q-100377,Anesthesiology,FL,True,True,4,6,True,None,,False,2025-07-01
+TDC-Q-100378,Surgery,WA,True,True,7,25,True,None,,False,2025-10-18
+TDC-Q-100379,Surgery,NJ,True,False,6,22,True,Installments,Lengthy form,True,2025-01-29
+TDC-Q-100380,Surgery,CA,True,False,6,33,True,Installments,Follow-up required,True,2025-03-08
+TDC-Q-100381,Surgery,WA,True,False,2,4,True,None,Stopped at payment review,True,2025-02-26
+TDC-Q-100382,OB-GYN,MA,True,True,6,9,False,Installments,,False,2025-03-11
+TDC-Q-100383,Emergency Medicine,NJ,True,False,7,23,True,None,Follow-up required,False,2025-04-25
+TDC-Q-100384,OB-GYN,IL,True,False,3,14,True,None,Follow-up required,False,2025-10-18
+TDC-Q-100385,Pediatrics,WA,True,True,6,17,True,Installments,,True,2025-06-19
+TDC-Q-100386,OB-GYN,WA,True,True,3,8,False,Installments,,True,2025-05-16
+TDC-Q-100387,Anesthesiology,TX,True,True,4,19,True,None,,True,2025-01-25
+TDC-Q-100388,Emergency Medicine,MA,False,False,0,0,False,None,Premium uncertainty,False,2025-09-10
+TDC-Q-100389,OB-GYN,MA,False,False,0,0,False,None,Lengthy form,False,2025-10-23
+TDC-Q-100390,Emergency Medicine,TX,True,True,2,21,True,Installments,,False,2025-02-23
+TDC-Q-100391,Surgery,MA,True,False,3,7,True,Installments,Follow-up required,False,2025-12-27
+TDC-Q-100392,Anesthesiology,NY,True,False,6,30,True,Annual,Lengthy form,False,2025-04-16
+TDC-Q-100393,Anesthesiology,IL,True,False,7,21,False,Annual,Lengthy form,True,2025-07-21
+TDC-Q-100394,Surgery,CA,False,False,0,0,False,None,Payment options unclear,True,2025-08-07
+TDC-Q-100395,Anesthesiology,NJ,True,False,3,9,True,Annual,Premium uncertainty,False,2025-02-11
+TDC-Q-100396,Internal Medicine,IL,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-08-30
+TDC-Q-100397,Anesthesiology,IL,False,False,0,0,False,None,Lengthy form,False,2025-04-05
+TDC-Q-100398,OB-GYN,NY,True,False,5,5,False,Installments,Coverage confusion,False,2025-04-26
+TDC-Q-100399,Internal Medicine,NY,True,False,7,9,True,None,Payment options unclear,False,2025-10-29
+TDC-Q-100400,Internal Medicine,MA,True,False,6,29,False,None,Premium uncertainty,False,2025-06-03
+TDC-Q-100401,Anesthesiology,CA,True,False,6,12,True,Installments,Premium uncertainty,True,2025-04-19
+TDC-Q-100402,Internal Medicine,MA,True,True,2,30,True,None,,True,2025-11-01
+TDC-Q-100403,Anesthesiology,TX,True,False,2,27,False,None,Payment options unclear,False,2025-09-24
+TDC-Q-100404,Internal Medicine,MA,False,False,0,0,False,None,Lengthy form,False,2025-03-18
+TDC-Q-100405,Pediatrics,TX,True,False,2,9,False,None,Payment options unclear,False,2025-05-16
+TDC-Q-100406,Anesthesiology,NJ,False,False,0,0,False,None,Follow-up required,False,2025-01-20
+TDC-Q-100407,Emergency Medicine,NY,True,False,6,28,True,Installments,Payment options unclear,True,2025-01-26
+TDC-Q-100408,OB-GYN,WA,False,False,0,0,False,None,Lengthy form,False,2025-06-05
+TDC-Q-100409,Emergency Medicine,TX,True,False,3,11,False,None,Coverage confusion,False,2025-05-18
+TDC-Q-100410,Pediatrics,TX,False,False,0,0,False,None,Premium uncertainty,False,2025-04-19
+TDC-Q-100411,Anesthesiology,NJ,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-01-29
+TDC-Q-100412,OB-GYN,MA,True,True,3,4,True,Annual,,True,2025-01-30
+TDC-Q-100413,Emergency Medicine,CA,True,True,4,15,False,Installments,,False,2025-09-16
+TDC-Q-100414,Anesthesiology,TX,False,False,0,0,False,None,Stopped at payment review,True,2025-05-04
+TDC-Q-100415,Pediatrics,NJ,True,False,3,33,False,Installments,Premium uncertainty,False,2025-12-19
+TDC-Q-100416,Internal Medicine,MA,True,False,2,13,True,Annual,Stopped at payment review,True,2025-12-13
+TDC-Q-100417,Anesthesiology,MA,True,False,6,4,True,Installments,Premium uncertainty,True,2025-11-04
+TDC-Q-100418,OB-GYN,IL,True,True,7,20,False,Installments,,False,2025-08-24
+TDC-Q-100419,Emergency Medicine,IL,True,True,7,28,True,Annual,,False,2025-10-15
+TDC-Q-100420,Anesthesiology,TX,True,False,5,7,False,Installments,Stopped at payment review,False,2025-05-22
+TDC-Q-100421,Anesthesiology,IL,True,False,3,12,True,Annual,Stopped at underwriting questions,False,2025-12-05
+TDC-Q-100422,Surgery,CA,True,False,7,34,False,Installments,Coverage confusion,False,2025-07-18
+TDC-Q-100423,Anesthesiology,FL,True,False,4,17,False,None,Payment options unclear,False,2025-03-29
+TDC-Q-100424,Internal Medicine,NJ,True,False,3,19,True,None,Payment options unclear,True,2025-04-24
+TDC-Q-100425,Anesthesiology,IL,True,True,5,24,False,Installments,,False,2025-08-26
+TDC-Q-100426,Internal Medicine,TX,True,False,5,15,True,None,Coverage confusion,False,2025-07-31
+TDC-Q-100427,Surgery,FL,True,True,4,29,False,Annual,,False,2025-04-03
+TDC-Q-100428,OB-GYN,NY,True,False,4,6,True,Installments,Payment options unclear,True,2025-03-28
+TDC-Q-100429,Internal Medicine,NY,True,False,6,30,False,Installments,Coverage confusion,False,2025-07-16
+TDC-Q-100430,Pediatrics,FL,True,True,7,26,True,Installments,,True,2025-01-10
+TDC-Q-100431,Anesthesiology,FL,True,False,3,25,False,Annual,Lengthy form,False,2025-09-15
+TDC-Q-100432,Internal Medicine,CA,True,True,4,21,False,None,,False,2025-08-11
+TDC-Q-100433,Emergency Medicine,WA,True,False,3,13,False,Annual,Premium uncertainty,True,2025-03-09
+TDC-Q-100434,Internal Medicine,NY,True,False,2,26,True,Installments,Stopped at payment review,False,2025-10-01
+TDC-Q-100435,Internal Medicine,TX,True,False,7,4,True,None,Lengthy form,False,2025-08-16
+TDC-Q-100436,Internal Medicine,IL,False,False,0,0,False,None,Coverage confusion,True,2025-04-16
+TDC-Q-100437,Emergency Medicine,TX,True,False,7,20,True,Installments,Stopped at underwriting questions,True,2025-09-19
+TDC-Q-100438,Internal Medicine,TX,True,False,5,15,True,Installments,Stopped at underwriting questions,True,2025-07-03
+TDC-Q-100439,OB-GYN,NY,False,False,0,0,False,None,Lengthy form,False,2025-04-17
+TDC-Q-100440,OB-GYN,FL,False,False,0,0,False,None,Lengthy form,True,2025-12-10
+TDC-Q-100441,Pediatrics,NJ,True,True,3,8,True,None,,True,2025-05-12
+TDC-Q-100442,OB-GYN,IL,True,False,5,6,True,Annual,Stopped at underwriting questions,True,2025-05-29
+TDC-Q-100443,OB-GYN,MA,True,False,7,10,True,Annual,Lengthy form,True,2025-12-06
+TDC-Q-100444,OB-GYN,NJ,True,False,6,20,True,Installments,Stopped at underwriting questions,False,2025-04-04
+TDC-Q-100445,Emergency Medicine,NJ,True,False,4,27,False,Installments,Stopped at payment review,True,2025-02-27
+TDC-Q-100446,Anesthesiology,CA,True,False,3,9,False,None,Coverage confusion,False,2025-04-03
+TDC-Q-100447,OB-GYN,CA,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-09-05
+TDC-Q-100448,Internal Medicine,MA,False,False,0,0,False,None,Coverage confusion,True,2025-02-02
+TDC-Q-100449,OB-GYN,CA,True,False,7,17,False,None,Follow-up required,True,2025-08-10
+TDC-Q-100450,OB-GYN,MA,True,False,3,6,True,None,Premium uncertainty,False,2025-09-11
+TDC-Q-100451,Emergency Medicine,WA,True,True,3,24,False,Annual,,True,2025-10-09
+TDC-Q-100452,Emergency Medicine,FL,False,False,0,0,False,None,Lengthy form,False,2025-08-16
+TDC-Q-100453,Internal Medicine,NJ,False,False,0,0,False,None,Coverage confusion,False,2025-03-02
+TDC-Q-100454,Anesthesiology,CA,False,False,0,0,False,None,Lengthy form,False,2025-07-31
+TDC-Q-100455,Pediatrics,CA,True,False,2,22,True,None,Stopped at payment review,False,2025-06-24
+TDC-Q-100456,Surgery,NJ,True,True,4,33,False,None,,False,2025-02-28
+TDC-Q-100457,Surgery,CA,True,False,4,25,False,None,Follow-up required,False,2025-12-26
+TDC-Q-100458,Surgery,NJ,True,True,3,29,True,Installments,,True,2025-04-07
+TDC-Q-100459,Surgery,NJ,True,False,3,24,True,Installments,Lengthy form,True,2025-08-19
+TDC-Q-100460,Anesthesiology,NY,False,False,0,0,False,None,Coverage confusion,True,2025-09-29
+TDC-Q-100461,Emergency Medicine,NJ,True,False,6,14,True,None,Stopped at underwriting questions,True,2025-02-23
+TDC-Q-100462,Anesthesiology,WA,False,False,0,0,False,None,Follow-up required,False,2025-08-03
+TDC-Q-100463,Emergency Medicine,WA,True,False,4,31,True,Annual,Coverage confusion,False,2025-12-26
+TDC-Q-100464,Anesthesiology,FL,True,False,3,16,False,None,Payment options unclear,True,2025-12-30
+TDC-Q-100465,Pediatrics,WA,True,False,7,10,False,None,Coverage confusion,False,2025-12-12
+TDC-Q-100466,Internal Medicine,TX,True,False,2,27,True,Annual,Stopped at payment review,True,2025-04-13
+TDC-Q-100467,OB-GYN,IL,True,True,3,6,False,Annual,,True,2025-07-03
+TDC-Q-100468,Internal Medicine,FL,False,False,0,0,False,None,Stopped at payment review,False,2025-05-02
+TDC-Q-100469,Anesthesiology,CA,True,False,5,27,False,None,Payment options unclear,True,2025-01-07
+TDC-Q-100470,Pediatrics,NJ,True,True,3,26,True,None,,True,2025-05-31
+TDC-Q-100471,Surgery,TX,False,False,0,0,False,None,Premium uncertainty,True,2025-09-21
+TDC-Q-100472,Internal Medicine,MA,True,False,4,19,True,Annual,Follow-up required,False,2025-01-03
+TDC-Q-100473,Anesthesiology,NY,True,False,2,12,False,None,Lengthy form,False,2025-09-09
+TDC-Q-100474,Anesthesiology,WA,True,True,6,17,True,None,,True,2025-09-16
+TDC-Q-100475,Pediatrics,MA,True,False,2,25,True,Annual,Stopped at payment review,False,2025-06-19
+TDC-Q-100476,Surgery,NJ,True,False,6,3,True,None,Payment options unclear,False,2025-05-04
+TDC-Q-100477,Anesthesiology,WA,True,True,5,10,False,Installments,,False,2025-01-13
+TDC-Q-100478,Pediatrics,NJ,True,False,5,5,False,None,Premium uncertainty,False,2025-09-21
+TDC-Q-100479,Surgery,CA,True,True,7,7,True,None,,True,2025-12-17
+TDC-Q-100480,Internal Medicine,FL,False,False,0,0,False,None,Follow-up required,False,2025-11-28
+TDC-Q-100481,Anesthesiology,NY,True,False,2,32,False,Annual,Lengthy form,True,2025-01-28
+TDC-Q-100482,Pediatrics,TX,True,False,6,17,False,Installments,Coverage confusion,False,2025-11-19
+TDC-Q-100483,Emergency Medicine,WA,False,False,0,0,False,None,Lengthy form,False,2025-12-11
+TDC-Q-100484,Internal Medicine,TX,True,False,7,5,True,Installments,Follow-up required,True,2025-05-29
+TDC-Q-100485,Internal Medicine,IL,True,False,5,27,False,None,Lengthy form,False,2025-03-22
+TDC-Q-100486,Anesthesiology,MA,True,True,6,21,True,Installments,,False,2025-01-06
+TDC-Q-100487,Internal Medicine,CA,True,True,6,28,True,Installments,,True,2025-06-26
+TDC-Q-100488,Anesthesiology,NY,True,False,3,14,True,None,Stopped at underwriting questions,False,2025-04-10
+TDC-Q-100489,Anesthesiology,CA,True,True,6,32,True,Installments,,True,2025-05-09
+TDC-Q-100490,Anesthesiology,NJ,True,True,4,25,True,None,,True,2025-02-21
+TDC-Q-100491,Internal Medicine,FL,True,False,4,34,False,Installments,Follow-up required,False,2025-12-22
+TDC-Q-100492,Pediatrics,WA,True,False,4,30,True,Annual,Payment options unclear,True,2025-04-24
+TDC-Q-100493,OB-GYN,WA,False,False,0,0,False,None,Premium uncertainty,False,2025-09-03
+TDC-Q-100494,Emergency Medicine,WA,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-09-07
+TDC-Q-100495,Anesthesiology,TX,True,True,4,11,True,Installments,,True,2025-02-08
+TDC-Q-100496,Anesthesiology,CA,True,False,6,28,True,Annual,Follow-up required,False,2025-10-06
+TDC-Q-100497,Anesthesiology,NY,False,False,0,0,False,None,Payment options unclear,False,2025-04-25
+TDC-Q-100498,Emergency Medicine,TX,True,True,5,26,True,None,,True,2025-11-11
+TDC-Q-100499,Surgery,NJ,True,False,3,14,True,None,Stopped at payment review,False,2025-07-03
+TDC-Q-100500,Emergency Medicine,FL,True,True,2,19,False,Annual,,True,2025-12-09
+TDC-Q-100501,OB-GYN,MA,True,False,5,32,True,Annual,Stopped at payment review,False,2025-02-22
+TDC-Q-100502,OB-GYN,NY,True,False,5,27,False,None,Stopped at payment review,True,2025-09-22
+TDC-Q-100503,Surgery,MA,True,False,4,25,False,Installments,Follow-up required,True,2025-09-14
+TDC-Q-100504,Surgery,FL,True,False,2,35,False,Annual,Premium uncertainty,True,2025-03-22
+TDC-Q-100505,Anesthesiology,TX,True,False,7,17,False,Installments,Stopped at payment review,True,2025-09-04
+TDC-Q-100506,Emergency Medicine,FL,False,False,0,0,False,None,Follow-up required,True,2025-11-28
+TDC-Q-100507,Internal Medicine,FL,False,False,0,0,False,None,Lengthy form,True,2025-10-21
+TDC-Q-100508,Anesthesiology,CA,True,True,6,12,True,Annual,,False,2025-04-03
+TDC-Q-100509,Pediatrics,CA,False,False,0,0,False,None,Stopped at payment review,False,2025-02-13
+TDC-Q-100510,Pediatrics,NJ,True,False,5,13,True,Installments,Follow-up required,True,2025-10-26
+TDC-Q-100511,Anesthesiology,IL,True,False,3,24,False,None,Follow-up required,True,2025-04-28
+TDC-Q-100512,Emergency Medicine,NY,False,False,0,0,False,None,Lengthy form,True,2025-04-14
+TDC-Q-100513,Surgery,TX,False,False,0,0,False,None,Premium uncertainty,False,2025-11-11
+TDC-Q-100514,Pediatrics,TX,True,False,2,33,True,None,Follow-up required,True,2025-12-14
+TDC-Q-100515,Pediatrics,MA,False,False,0,0,False,None,Payment options unclear,True,2025-12-24
+TDC-Q-100516,Surgery,NJ,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-06-29
+TDC-Q-100517,Surgery,IL,True,False,5,17,True,Installments,Follow-up required,False,2025-05-12
+TDC-Q-100518,Anesthesiology,CA,True,True,6,10,True,Installments,,True,2025-12-19
+TDC-Q-100519,OB-GYN,TX,True,False,3,30,False,Installments,Stopped at underwriting questions,False,2025-10-17
+TDC-Q-100520,OB-GYN,MA,True,False,3,29,False,Annual,Payment options unclear,False,2025-05-10
+TDC-Q-100521,OB-GYN,MA,True,False,7,11,True,None,Premium uncertainty,False,2025-12-25
+TDC-Q-100522,Surgery,MA,True,True,4,6,True,Installments,,True,2025-02-16
+TDC-Q-100523,Pediatrics,MA,True,False,2,7,False,Annual,Payment options unclear,True,2025-11-08
+TDC-Q-100524,Emergency Medicine,MA,True,False,6,21,True,Annual,Stopped at payment review,False,2025-08-13
+TDC-Q-100525,Anesthesiology,IL,True,True,3,5,True,None,,True,2025-12-12
+TDC-Q-100526,Surgery,CA,True,False,3,8,False,Installments,Payment options unclear,False,2025-07-27
+TDC-Q-100527,Internal Medicine,TX,True,False,2,21,False,Installments,Stopped at underwriting questions,False,2025-04-26
+TDC-Q-100528,Emergency Medicine,CA,True,False,4,14,False,None,Lengthy form,True,2025-09-15
+TDC-Q-100529,Internal Medicine,IL,True,False,6,19,False,Installments,Follow-up required,False,2025-05-05
+TDC-Q-100530,Anesthesiology,NJ,True,False,6,4,False,Annual,Payment options unclear,True,2025-07-15
+TDC-Q-100531,Anesthesiology,FL,True,False,4,29,False,None,Follow-up required,True,2025-12-25
+TDC-Q-100532,OB-GYN,TX,True,True,5,24,True,None,,True,2025-09-01
+TDC-Q-100533,Surgery,IL,True,False,3,15,False,None,Premium uncertainty,True,2025-05-04
+TDC-Q-100534,Surgery,FL,True,True,3,25,True,Annual,,True,2025-02-10
+TDC-Q-100535,Pediatrics,CA,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-09-04
+TDC-Q-100536,OB-GYN,NJ,True,False,6,20,False,Annual,Stopped at underwriting questions,False,2025-07-23
+TDC-Q-100537,Surgery,CA,True,False,6,30,False,None,Lengthy form,False,2025-07-21
+TDC-Q-100538,Internal Medicine,NJ,True,False,4,3,True,None,Premium uncertainty,False,2025-10-25
+TDC-Q-100539,OB-GYN,IL,True,False,3,19,True,Installments,Coverage confusion,False,2025-07-07
+TDC-Q-100540,Emergency Medicine,FL,True,False,5,26,False,Installments,Payment options unclear,False,2025-04-03
+TDC-Q-100541,Anesthesiology,FL,True,False,2,20,True,None,Coverage confusion,False,2025-04-11
+TDC-Q-100542,Surgery,NJ,True,False,2,14,False,Installments,Premium uncertainty,False,2025-09-07
+TDC-Q-100543,Pediatrics,CA,True,False,5,9,True,Annual,Premium uncertainty,False,2025-09-01
+TDC-Q-100544,Anesthesiology,WA,True,False,4,26,False,None,Follow-up required,False,2025-06-26
+TDC-Q-100545,Internal Medicine,WA,True,False,7,15,True,Installments,Payment options unclear,False,2025-12-11
+TDC-Q-100546,Anesthesiology,NJ,False,False,0,0,False,None,Lengthy form,False,2025-11-11
+TDC-Q-100547,Anesthesiology,NY,True,False,3,24,False,None,Follow-up required,False,2025-02-06
+TDC-Q-100548,OB-GYN,FL,True,True,4,23,False,None,,False,2025-11-06
+TDC-Q-100549,OB-GYN,NJ,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-10-28
+TDC-Q-100550,Emergency Medicine,NY,False,False,0,0,False,None,Premium uncertainty,True,2025-03-06
+TDC-Q-100551,OB-GYN,TX,True,False,3,13,False,Annual,Lengthy form,True,2025-08-31
+TDC-Q-100552,Emergency Medicine,TX,True,True,2,19,True,Annual,,False,2025-06-08
+TDC-Q-100553,Anesthesiology,IL,True,True,5,11,True,None,,True,2025-01-15
+TDC-Q-100554,OB-GYN,WA,True,False,5,32,False,None,Coverage confusion,True,2025-12-24
+TDC-Q-100555,Pediatrics,NJ,True,False,7,30,False,Installments,Coverage confusion,True,2025-02-15
+TDC-Q-100556,OB-GYN,WA,False,False,0,0,False,None,Coverage confusion,False,2025-03-21
+TDC-Q-100557,Internal Medicine,NY,True,True,4,21,False,None,,True,2025-12-19
+TDC-Q-100558,Emergency Medicine,IL,False,False,0,0,False,None,Lengthy form,False,2025-05-30
+TDC-Q-100559,Pediatrics,WA,True,True,3,29,False,Installments,,True,2025-03-25
+TDC-Q-100560,Emergency Medicine,FL,False,False,0,0,False,None,Payment options unclear,True,2025-08-05
+TDC-Q-100561,Pediatrics,IL,True,False,4,20,False,Annual,Stopped at underwriting questions,True,2025-04-04
+TDC-Q-100562,Internal Medicine,NJ,True,False,6,31,False,None,Follow-up required,False,2025-04-07
+TDC-Q-100563,Surgery,CA,True,True,6,4,True,Annual,,False,2025-05-18
+TDC-Q-100564,Emergency Medicine,CA,True,False,3,8,True,Annual,Coverage confusion,True,2025-06-25
+TDC-Q-100565,OB-GYN,NJ,False,False,0,0,False,None,Payment options unclear,False,2025-12-23
+TDC-Q-100566,Internal Medicine,NY,True,False,2,20,False,Annual,Follow-up required,False,2025-04-03
+TDC-Q-100567,Emergency Medicine,CA,True,False,2,18,False,Installments,Premium uncertainty,True,2025-04-12
+TDC-Q-100568,Anesthesiology,TX,False,False,0,0,False,None,Follow-up required,True,2025-08-31
+TDC-Q-100569,Anesthesiology,IL,False,False,0,0,False,None,Payment options unclear,True,2025-11-19
+TDC-Q-100570,Pediatrics,TX,True,False,4,33,False,Annual,Payment options unclear,True,2025-12-08
+TDC-Q-100571,Surgery,MA,True,True,4,3,True,Installments,,True,2025-07-22
+TDC-Q-100572,Internal Medicine,NJ,True,True,7,12,False,Annual,,True,2025-03-22
+TDC-Q-100573,Internal Medicine,WA,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-01-31
+TDC-Q-100574,Surgery,TX,True,False,3,34,True,Installments,Follow-up required,False,2025-08-13
+TDC-Q-100575,Anesthesiology,MA,True,True,4,11,False,Annual,,False,2025-12-28
+TDC-Q-100576,Pediatrics,IL,False,False,0,0,False,None,Follow-up required,False,2025-04-08
+TDC-Q-100577,OB-GYN,WA,True,False,7,32,False,None,Stopped at underwriting questions,True,2025-02-05
+TDC-Q-100578,OB-GYN,IL,True,False,6,26,False,Annual,Stopped at underwriting questions,False,2025-04-05
+TDC-Q-100579,OB-GYN,FL,True,False,4,7,False,Annual,Follow-up required,False,2025-10-10
+TDC-Q-100580,OB-GYN,WA,True,False,5,23,True,Annual,Follow-up required,True,2025-01-23
+TDC-Q-100581,Internal Medicine,FL,True,True,2,34,True,Annual,,True,2025-10-20
+TDC-Q-100582,Anesthesiology,NJ,False,False,0,0,False,None,Follow-up required,False,2025-01-26
+TDC-Q-100583,Pediatrics,TX,True,True,2,16,False,Annual,,False,2025-11-24
+TDC-Q-100584,Pediatrics,MA,True,False,4,6,False,None,Lengthy form,True,2025-06-05
+TDC-Q-100585,Pediatrics,TX,True,True,2,17,False,Annual,,True,2025-09-27
+TDC-Q-100586,Anesthesiology,NY,True,False,6,29,True,None,Follow-up required,False,2025-12-12
+TDC-Q-100587,Anesthesiology,MA,False,False,0,0,False,None,Lengthy form,True,2025-04-03
+TDC-Q-100588,Pediatrics,WA,False,False,0,0,False,None,Stopped at payment review,True,2025-10-01
+TDC-Q-100589,OB-GYN,WA,False,False,0,0,False,None,Follow-up required,False,2025-07-10
+TDC-Q-100590,Anesthesiology,MA,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-11-08
+TDC-Q-100591,Pediatrics,FL,True,False,5,19,False,Installments,Coverage confusion,False,2025-01-01
+TDC-Q-100592,Pediatrics,CA,True,False,6,11,False,Annual,Payment options unclear,True,2025-04-20
+TDC-Q-100593,Anesthesiology,IL,True,True,6,35,True,Annual,,True,2025-08-24
+TDC-Q-100594,Surgery,IL,True,True,4,18,True,Installments,,False,2025-02-17
+TDC-Q-100595,Pediatrics,FL,False,False,0,0,False,None,Stopped at payment review,True,2025-06-16
+TDC-Q-100596,Surgery,NJ,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-11-01
+TDC-Q-100597,Anesthesiology,MA,True,True,2,6,False,Installments,,False,2025-08-02
+TDC-Q-100598,Anesthesiology,CA,True,True,7,27,True,Installments,,True,2025-06-13
+TDC-Q-100599,Pediatrics,FL,True,False,3,6,False,Installments,Stopped at underwriting questions,True,2025-04-24
+TDC-Q-100600,OB-GYN,MA,False,False,0,0,False,None,Premium uncertainty,True,2025-06-22
+TDC-Q-100601,Pediatrics,CA,True,False,6,28,False,Annual,Coverage confusion,False,2025-12-24
+TDC-Q-100602,Emergency Medicine,FL,True,True,5,28,True,None,,True,2025-05-05
+TDC-Q-100603,Emergency Medicine,WA,True,False,7,8,True,None,Coverage confusion,False,2025-07-07
+TDC-Q-100604,OB-GYN,WA,True,True,6,4,False,Annual,,False,2025-11-12
+TDC-Q-100605,Pediatrics,NY,False,False,0,0,False,None,Coverage confusion,True,2025-04-30
+TDC-Q-100606,OB-GYN,NY,True,False,7,8,True,None,Lengthy form,True,2025-11-14
+TDC-Q-100607,Internal Medicine,WA,True,False,7,10,False,Installments,Coverage confusion,True,2025-06-19
+TDC-Q-100608,Pediatrics,FL,True,False,3,19,False,None,Stopped at payment review,True,2025-12-22
+TDC-Q-100609,Pediatrics,CA,True,False,4,13,True,Installments,Premium uncertainty,False,2025-01-28
+TDC-Q-100610,Anesthesiology,CA,False,False,0,0,False,None,Lengthy form,False,2025-12-05
+TDC-Q-100611,Anesthesiology,WA,True,False,2,4,False,None,Coverage confusion,True,2025-07-14
+TDC-Q-100612,Emergency Medicine,TX,True,False,3,15,False,None,Stopped at payment review,True,2025-01-21
+TDC-Q-100613,OB-GYN,WA,True,False,5,28,True,Annual,Payment options unclear,False,2025-07-01
+TDC-Q-100614,Pediatrics,IL,True,True,2,19,False,Annual,,False,2025-04-26
+TDC-Q-100615,Emergency Medicine,NY,True,False,2,27,True,Installments,Premium uncertainty,True,2025-08-07
+TDC-Q-100616,OB-GYN,NJ,True,False,6,11,True,None,Premium uncertainty,True,2025-03-12
+TDC-Q-100617,Anesthesiology,NY,True,False,5,12,True,Installments,Lengthy form,True,2025-04-05
+TDC-Q-100618,Anesthesiology,CA,True,True,4,29,False,Installments,,False,2025-11-23
+TDC-Q-100619,Surgery,TX,True,True,3,14,True,None,,False,2025-11-07
+TDC-Q-100620,Surgery,FL,True,False,7,4,False,Annual,Stopped at payment review,False,2025-03-10
+TDC-Q-100621,Anesthesiology,WA,False,False,0,0,False,None,Premium uncertainty,False,2025-09-09
+TDC-Q-100622,Surgery,NY,False,False,0,0,False,None,Premium uncertainty,True,2025-01-17
+TDC-Q-100623,Internal Medicine,IL,False,False,0,0,False,None,Coverage confusion,True,2025-12-10
+TDC-Q-100624,Internal Medicine,NY,True,True,5,34,False,Installments,,True,2025-08-07
+TDC-Q-100625,Internal Medicine,MA,False,False,0,0,False,None,Stopped at payment review,False,2025-07-21
+TDC-Q-100626,Internal Medicine,NJ,True,False,5,5,True,None,Follow-up required,False,2025-01-21
+TDC-Q-100627,Pediatrics,CA,False,False,0,0,False,None,Premium uncertainty,False,2025-08-14
+TDC-Q-100628,OB-GYN,IL,False,False,0,0,False,None,Coverage confusion,True,2025-08-05
+TDC-Q-100629,Internal Medicine,NY,True,False,5,31,True,None,Follow-up required,True,2025-04-03
+TDC-Q-100630,Emergency Medicine,WA,True,False,5,4,True,Installments,Follow-up required,True,2025-08-21
+TDC-Q-100631,OB-GYN,NY,True,False,7,10,True,Annual,Stopped at payment review,False,2025-11-21
+TDC-Q-100632,Pediatrics,MA,True,True,7,35,True,Installments,,False,2025-01-23
+TDC-Q-100633,Pediatrics,NY,True,False,3,12,True,None,Lengthy form,False,2025-06-07
+TDC-Q-100634,Emergency Medicine,IL,True,False,7,14,True,Annual,Premium uncertainty,True,2025-11-15
+TDC-Q-100635,Emergency Medicine,NJ,True,True,5,3,False,Annual,,True,2025-10-29
+TDC-Q-100636,Emergency Medicine,MA,False,False,0,0,False,None,Coverage confusion,True,2025-11-04
+TDC-Q-100637,Pediatrics,IL,True,True,6,16,True,Annual,,True,2025-01-29
+TDC-Q-100638,Surgery,CA,True,True,7,22,False,Annual,,True,2025-02-25
+TDC-Q-100639,Surgery,NY,False,False,0,0,False,None,Stopped at payment review,False,2025-11-09
+TDC-Q-100640,Anesthesiology,WA,True,False,2,8,False,Installments,Payment options unclear,False,2025-02-04
+TDC-Q-100641,Pediatrics,TX,False,False,0,0,False,None,Payment options unclear,False,2025-03-10
+TDC-Q-100642,OB-GYN,WA,True,False,6,29,True,None,Premium uncertainty,True,2025-02-25
+TDC-Q-100643,Anesthesiology,IL,True,False,5,23,False,None,Follow-up required,False,2025-03-08
+TDC-Q-100644,Pediatrics,NJ,False,False,0,0,False,None,Coverage confusion,True,2025-11-09
+TDC-Q-100645,OB-GYN,FL,True,False,2,10,True,Installments,Stopped at payment review,True,2025-04-17
+TDC-Q-100646,Emergency Medicine,CA,False,False,0,0,False,None,Payment options unclear,False,2025-10-14
+TDC-Q-100647,Anesthesiology,FL,True,True,7,21,False,Annual,,False,2025-06-03
+TDC-Q-100648,Internal Medicine,WA,True,True,4,28,True,Annual,,True,2025-06-19
+TDC-Q-100649,Emergency Medicine,NJ,True,False,2,11,False,Annual,Stopped at payment review,False,2025-10-02
+TDC-Q-100650,Emergency Medicine,CA,True,False,6,22,False,None,Follow-up required,True,2025-04-17
+TDC-Q-100651,Internal Medicine,NY,True,False,4,4,False,Installments,Stopped at payment review,True,2025-10-20
+TDC-Q-100652,Surgery,TX,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-12-28
+TDC-Q-100653,Internal Medicine,IL,True,False,5,8,False,Annual,Payment options unclear,False,2025-06-04
+TDC-Q-100654,OB-GYN,NY,True,False,2,26,True,Annual,Lengthy form,False,2025-09-17
+TDC-Q-100655,Pediatrics,NY,True,False,3,24,False,None,Stopped at underwriting questions,False,2025-06-17
+TDC-Q-100656,Pediatrics,NY,True,True,3,5,False,Installments,,True,2025-01-03
+TDC-Q-100657,Anesthesiology,TX,True,True,4,32,True,Annual,,False,2025-01-12
+TDC-Q-100658,Surgery,WA,True,False,3,15,False,Installments,Follow-up required,False,2025-08-14
+TDC-Q-100659,Surgery,NY,True,False,4,10,True,None,Follow-up required,True,2025-04-16
+TDC-Q-100660,OB-GYN,IL,True,False,3,21,True,Annual,Lengthy form,False,2025-11-10
+TDC-Q-100661,Emergency Medicine,CA,True,False,3,4,False,None,Lengthy form,True,2025-07-16
+TDC-Q-100662,Emergency Medicine,MA,True,True,3,31,False,Installments,,False,2025-04-12
+TDC-Q-100663,Pediatrics,NY,True,False,2,32,True,Installments,Payment options unclear,False,2025-08-29
+TDC-Q-100664,Surgery,IL,True,True,4,28,True,None,,False,2025-06-16
+TDC-Q-100665,Emergency Medicine,CA,False,False,0,0,False,None,Lengthy form,False,2025-02-27
+TDC-Q-100666,Emergency Medicine,NY,True,False,4,25,True,None,Lengthy form,False,2026-01-01
+TDC-Q-100667,Pediatrics,TX,True,False,4,32,False,None,Coverage confusion,True,2025-11-14
+TDC-Q-100668,Surgery,NJ,True,False,5,7,False,Annual,Stopped at underwriting questions,False,2025-08-11
+TDC-Q-100669,Anesthesiology,FL,True,False,3,7,False,Annual,Follow-up required,False,2025-06-16
+TDC-Q-100670,Surgery,IL,True,False,5,7,True,None,Stopped at underwriting questions,False,2025-06-17
+TDC-Q-100671,Anesthesiology,CA,False,False,0,0,False,None,Lengthy form,True,2025-03-13
+TDC-Q-100672,Anesthesiology,NY,True,True,5,21,False,None,,False,2025-04-11
+TDC-Q-100673,OB-GYN,IL,True,False,6,22,False,None,Payment options unclear,True,2025-10-26
+TDC-Q-100674,Pediatrics,MA,True,False,3,21,True,Installments,Follow-up required,True,2025-01-01
+TDC-Q-100675,OB-GYN,CA,True,True,3,30,False,None,,False,2025-12-31
+TDC-Q-100676,Emergency Medicine,MA,False,False,0,0,False,None,Coverage confusion,True,2025-12-06
+TDC-Q-100677,Surgery,FL,True,False,6,27,False,Installments,Premium uncertainty,False,2025-12-10
+TDC-Q-100678,Internal Medicine,TX,True,True,7,4,True,None,,False,2025-12-03
+TDC-Q-100679,Surgery,TX,False,False,0,0,False,None,Premium uncertainty,False,2025-08-22
+TDC-Q-100680,Pediatrics,NY,False,False,0,0,False,None,Coverage confusion,False,2025-10-10
+TDC-Q-100681,Emergency Medicine,WA,False,False,0,0,False,None,Premium uncertainty,True,2025-08-06
+TDC-Q-100682,Emergency Medicine,FL,True,False,7,35,False,Installments,Follow-up required,False,2025-01-18
+TDC-Q-100683,Emergency Medicine,WA,True,False,2,33,True,Annual,Stopped at payment review,False,2025-08-27
+TDC-Q-100684,Pediatrics,TX,True,False,3,33,True,None,Stopped at payment review,False,2025-11-10
+TDC-Q-100685,Pediatrics,CA,True,False,5,32,False,None,Stopped at payment review,False,2025-08-04
+TDC-Q-100686,OB-GYN,NY,True,False,2,22,False,Annual,Stopped at payment review,False,2025-10-24
+TDC-Q-100687,Internal Medicine,IL,True,False,7,4,False,Installments,Lengthy form,True,2025-09-16
+TDC-Q-100688,OB-GYN,NY,True,False,6,20,False,Installments,Lengthy form,True,2025-11-06
+TDC-Q-100689,Anesthesiology,NY,True,False,7,31,False,Annual,Payment options unclear,True,2025-09-06
+TDC-Q-100690,Internal Medicine,WA,True,False,2,12,True,Installments,Stopped at underwriting questions,False,2025-07-16
+TDC-Q-100691,Emergency Medicine,NY,True,False,3,25,True,None,Payment options unclear,True,2025-01-27
+TDC-Q-100692,Emergency Medicine,NJ,True,False,4,33,True,Installments,Stopped at payment review,False,2025-08-31
+TDC-Q-100693,Pediatrics,MA,True,True,2,21,False,Installments,,False,2025-09-29
+TDC-Q-100694,Pediatrics,WA,True,True,5,20,False,Installments,,False,2025-02-20
+TDC-Q-100695,Pediatrics,MA,True,False,5,18,True,None,Payment options unclear,True,2025-06-10
+TDC-Q-100696,Internal Medicine,TX,True,False,2,29,True,None,Lengthy form,False,2025-06-29
+TDC-Q-100697,OB-GYN,IL,True,False,3,5,True,None,Lengthy form,True,2025-11-01
+TDC-Q-100698,Anesthesiology,TX,True,False,7,10,True,None,Premium uncertainty,False,2025-12-03
+TDC-Q-100699,Anesthesiology,NY,True,True,4,21,False,None,,True,2025-11-24
+TDC-Q-100700,OB-GYN,MA,False,False,0,0,False,None,Stopped at payment review,False,2025-05-12
+TDC-Q-100701,OB-GYN,CA,True,True,5,27,False,Annual,,False,2025-05-16
+TDC-Q-100702,Internal Medicine,NJ,True,False,3,28,True,None,Coverage confusion,True,2025-03-15
+TDC-Q-100703,Surgery,TX,False,False,0,0,False,None,Coverage confusion,False,2025-02-22
+TDC-Q-100704,Internal Medicine,IL,True,True,5,4,False,Annual,,True,2025-01-20
+TDC-Q-100705,OB-GYN,NY,False,False,0,0,False,None,Stopped at payment review,False,2025-07-20
+TDC-Q-100706,Anesthesiology,NJ,True,False,5,30,False,None,Stopped at underwriting questions,True,2025-10-04
+TDC-Q-100707,Emergency Medicine,NJ,True,True,2,25,False,None,,False,2025-07-25
+TDC-Q-100708,Anesthesiology,TX,True,False,4,24,True,Installments,Stopped at underwriting questions,False,2025-11-28
+TDC-Q-100709,Pediatrics,CA,True,True,5,15,False,None,,False,2025-02-24
+TDC-Q-100710,Internal Medicine,NJ,True,False,7,15,True,Annual,Premium uncertainty,True,2025-10-31
+TDC-Q-100711,Emergency Medicine,TX,True,False,6,22,False,None,Stopped at underwriting questions,False,2025-01-09
+TDC-Q-100712,Internal Medicine,WA,True,False,7,5,False,Annual,Premium uncertainty,False,2025-12-14
+TDC-Q-100713,Pediatrics,FL,True,False,2,5,True,Installments,Stopped at payment review,True,2025-08-30
+TDC-Q-100714,Anesthesiology,NY,True,True,2,14,True,Installments,,True,2025-08-22
+TDC-Q-100715,Internal Medicine,TX,True,False,2,34,True,Annual,Stopped at underwriting questions,True,2025-08-07
+TDC-Q-100716,Anesthesiology,MA,True,False,4,10,True,Installments,Stopped at underwriting questions,True,2025-01-24
+TDC-Q-100717,Internal Medicine,TX,True,False,4,12,False,Annual,Stopped at payment review,False,2025-10-11
+TDC-Q-100718,Surgery,CA,True,False,3,9,False,Annual,Lengthy form,False,2025-02-11
+TDC-Q-100719,Surgery,TX,True,True,7,21,False,None,,False,2025-12-21
+TDC-Q-100720,Surgery,IL,True,True,6,31,False,Annual,,True,2025-11-09
+TDC-Q-100721,Surgery,NJ,True,False,6,8,False,Installments,Coverage confusion,True,2025-10-13
+TDC-Q-100722,Internal Medicine,TX,True,True,6,26,True,Installments,,True,2025-05-22
+TDC-Q-100723,Internal Medicine,NY,True,True,7,33,False,Annual,,True,2025-12-10
+TDC-Q-100724,Anesthesiology,WA,True,True,4,16,False,Installments,,False,2025-11-12
+TDC-Q-100725,Internal Medicine,TX,False,False,0,0,False,None,Stopped at payment review,True,2025-10-03
+TDC-Q-100726,Internal Medicine,NJ,True,True,6,10,True,Annual,,False,2025-10-31
+TDC-Q-100727,Surgery,WA,True,False,3,10,False,Annual,Lengthy form,True,2025-07-31
+TDC-Q-100728,Surgery,TX,True,False,5,34,True,Installments,Premium uncertainty,True,2025-11-09
+TDC-Q-100729,Surgery,MA,False,False,0,0,False,None,Payment options unclear,True,2025-08-23
+TDC-Q-100730,OB-GYN,IL,True,False,3,24,True,Annual,Stopped at payment review,True,2025-05-24
+TDC-Q-100731,Emergency Medicine,NJ,True,True,5,13,False,Annual,,False,2025-11-06
+TDC-Q-100732,Pediatrics,NY,True,False,6,17,True,Installments,Stopped at underwriting questions,False,2025-04-21
+TDC-Q-100733,Emergency Medicine,IL,False,False,0,0,False,None,Lengthy form,False,2025-05-07
+TDC-Q-100734,Emergency Medicine,FL,True,False,6,12,True,Installments,Lengthy form,True,2025-08-29
+TDC-Q-100735,Pediatrics,MA,True,False,5,9,False,Installments,Premium uncertainty,True,2025-10-13
+TDC-Q-100736,Anesthesiology,MA,True,False,3,11,False,Installments,Premium uncertainty,True,2025-01-09
+TDC-Q-100737,Anesthesiology,IL,False,False,0,0,False,None,Premium uncertainty,False,2025-10-20
+TDC-Q-100738,Emergency Medicine,NY,True,False,7,28,True,Installments,Stopped at payment review,False,2025-12-27
+TDC-Q-100739,Internal Medicine,MA,True,False,7,24,True,Installments,Coverage confusion,False,2025-12-24
+TDC-Q-100740,Internal Medicine,WA,True,False,7,6,False,Annual,Lengthy form,False,2025-07-07
+TDC-Q-100741,Pediatrics,CA,False,False,0,0,False,None,Payment options unclear,False,2025-03-31
+TDC-Q-100742,Anesthesiology,FL,True,False,3,24,True,None,Lengthy form,False,2025-10-25
+TDC-Q-100743,Surgery,WA,True,False,4,20,False,Installments,Lengthy form,True,2025-07-10
+TDC-Q-100744,Emergency Medicine,TX,True,False,5,21,False,None,Payment options unclear,True,2025-04-07
+TDC-Q-100745,Internal Medicine,TX,False,False,0,0,False,None,Coverage confusion,True,2025-05-28
+TDC-Q-100746,Surgery,IL,True,True,2,12,False,Annual,,True,2025-09-24
+TDC-Q-100747,Emergency Medicine,NY,True,False,5,25,False,Installments,Stopped at payment review,True,2025-05-30
+TDC-Q-100748,Internal Medicine,FL,True,True,6,24,False,None,,False,2025-12-02
+TDC-Q-100749,Pediatrics,NJ,True,False,5,22,True,Installments,Premium uncertainty,False,2025-04-27
+TDC-Q-100750,OB-GYN,IL,False,False,0,0,False,None,Stopped at underwriting questions,True,2025-03-17
+TDC-Q-100751,Emergency Medicine,NY,True,False,6,13,False,Annual,Premium uncertainty,True,2025-03-24
+TDC-Q-100752,Internal Medicine,WA,True,True,6,11,False,Installments,,False,2025-04-05
+TDC-Q-100753,Anesthesiology,CA,True,False,7,23,False,Annual,Payment options unclear,False,2025-10-04
+TDC-Q-100754,OB-GYN,TX,True,False,2,28,False,Annual,Coverage confusion,False,2025-03-21
+TDC-Q-100755,Pediatrics,WA,True,False,7,21,False,Installments,Stopped at underwriting questions,True,2025-10-17
+TDC-Q-100756,OB-GYN,TX,False,False,0,0,False,None,Stopped at payment review,False,2025-01-21
+TDC-Q-100757,Pediatrics,TX,True,False,4,4,False,None,Stopped at underwriting questions,True,2025-08-17
+TDC-Q-100758,OB-GYN,CA,True,True,6,15,True,Installments,,True,2025-01-12
+TDC-Q-100759,Emergency Medicine,TX,True,False,6,28,True,Installments,Payment options unclear,True,2025-12-08
+TDC-Q-100760,Surgery,MA,True,False,4,27,False,Annual,Payment options unclear,False,2025-06-29
+TDC-Q-100761,Pediatrics,TX,True,False,3,31,False,Installments,Payment options unclear,True,2025-08-06
+TDC-Q-100762,Surgery,TX,False,False,0,0,False,None,Premium uncertainty,True,2025-06-05
+TDC-Q-100763,Pediatrics,WA,False,False,0,0,False,None,Lengthy form,False,2025-02-15
+TDC-Q-100764,Anesthesiology,IL,True,False,5,14,False,None,Follow-up required,True,2025-04-13
+TDC-Q-100765,OB-GYN,NJ,True,False,2,22,False,Installments,Follow-up required,False,2025-04-25
+TDC-Q-100766,Surgery,IL,True,True,4,33,True,None,,False,2025-08-02
+TDC-Q-100767,Anesthesiology,FL,True,False,2,10,False,Installments,Lengthy form,False,2025-10-25
+TDC-Q-100768,Pediatrics,MA,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-11-18
+TDC-Q-100769,Anesthesiology,TX,False,False,0,0,False,None,Payment options unclear,True,2025-05-13
+TDC-Q-100770,Internal Medicine,NY,True,False,4,32,True,Installments,Premium uncertainty,True,2025-05-20
+TDC-Q-100771,Anesthesiology,WA,True,False,2,21,False,None,Stopped at payment review,True,2025-09-21
+TDC-Q-100772,Surgery,TX,True,False,6,13,False,Installments,Stopped at underwriting questions,False,2025-05-19
+TDC-Q-100773,Pediatrics,WA,True,True,3,3,True,None,,False,2025-07-10
+TDC-Q-100774,Emergency Medicine,WA,False,False,0,0,False,None,Premium uncertainty,True,2025-04-22
+TDC-Q-100775,Surgery,FL,True,False,6,10,False,Installments,Lengthy form,True,2025-03-09
+TDC-Q-100776,OB-GYN,IL,True,False,7,26,True,Installments,Follow-up required,False,2025-03-30
+TDC-Q-100777,Anesthesiology,TX,True,True,3,11,True,None,,True,2025-06-07
+TDC-Q-100778,Surgery,TX,True,True,5,10,True,Annual,,False,2025-08-09
+TDC-Q-100779,Internal Medicine,CA,True,True,7,35,True,Installments,,True,2025-05-10
+TDC-Q-100780,OB-GYN,CA,True,True,2,10,True,None,,True,2025-04-05
+TDC-Q-100781,Internal Medicine,NY,True,True,7,20,False,Installments,,True,2025-09-14
+TDC-Q-100782,Pediatrics,TX,True,False,2,3,True,None,Premium uncertainty,False,2025-03-29
+TDC-Q-100783,Internal Medicine,FL,True,False,6,33,False,None,Follow-up required,True,2025-08-14
+TDC-Q-100784,OB-GYN,MA,True,True,5,16,True,Installments,,True,2025-06-10
+TDC-Q-100785,Internal Medicine,NY,True,False,5,26,False,None,Stopped at payment review,True,2025-02-12
+TDC-Q-100786,Internal Medicine,MA,True,False,4,32,False,None,Stopped at underwriting questions,False,2025-04-26
+TDC-Q-100787,OB-GYN,MA,False,False,0,0,False,None,Premium uncertainty,True,2025-09-01
+TDC-Q-100788,Internal Medicine,NJ,True,True,7,9,False,Installments,,True,2025-03-03
+TDC-Q-100789,Emergency Medicine,TX,True,False,7,13,True,Installments,Premium uncertainty,False,2025-04-13
+TDC-Q-100790,Internal Medicine,FL,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-09-13
+TDC-Q-100791,Pediatrics,IL,True,False,7,28,False,Installments,Stopped at payment review,False,2025-09-06
+TDC-Q-100792,Emergency Medicine,TX,True,True,2,19,False,Installments,,True,2025-11-18
+TDC-Q-100793,Internal Medicine,CA,True,True,2,34,True,Annual,,False,2025-11-06
+TDC-Q-100794,OB-GYN,TX,True,True,2,34,False,Annual,,False,2025-12-05
+TDC-Q-100795,Emergency Medicine,IL,False,False,0,0,False,None,Follow-up required,False,2025-10-04
+TDC-Q-100796,Emergency Medicine,TX,True,True,5,31,False,Installments,,False,2025-08-24
+TDC-Q-100797,Surgery,IL,True,True,7,13,False,Installments,,True,2025-06-09
+TDC-Q-100798,Emergency Medicine,TX,False,False,0,0,False,None,Follow-up required,False,2025-12-04
+TDC-Q-100799,Emergency Medicine,NY,False,False,0,0,False,None,Follow-up required,True,2025-07-20
+TDC-Q-100800,Pediatrics,MA,True,False,6,25,False,Installments,Lengthy form,True,2025-10-30
+TDC-Q-100801,OB-GYN,WA,True,True,7,4,False,Installments,,True,2025-08-08
+TDC-Q-100802,Emergency Medicine,WA,True,False,2,18,True,Annual,Stopped at payment review,False,2025-10-31
+TDC-Q-100803,Internal Medicine,IL,True,False,2,24,True,Annual,Follow-up required,False,2025-01-20
+TDC-Q-100804,Anesthesiology,MA,False,False,0,0,False,None,Follow-up required,False,2025-05-17
+TDC-Q-100805,Emergency Medicine,CA,True,False,4,27,False,Installments,Follow-up required,True,2025-09-08
+TDC-Q-100806,Anesthesiology,FL,True,False,4,34,False,Annual,Follow-up required,False,2025-07-06
+TDC-Q-100807,Surgery,NJ,False,False,0,0,False,None,Stopped at payment review,True,2025-10-02
+TDC-Q-100808,OB-GYN,CA,True,False,4,28,True,None,Stopped at payment review,True,2025-10-24
+TDC-Q-100809,OB-GYN,IL,True,False,2,33,False,Annual,Payment options unclear,True,2025-11-30
+TDC-Q-100810,OB-GYN,MA,True,False,7,23,True,Installments,Coverage confusion,False,2025-11-16
+TDC-Q-100811,Anesthesiology,NY,False,False,0,0,False,None,Lengthy form,True,2025-10-23
+TDC-Q-100812,Surgery,NJ,False,False,0,0,False,None,Payment options unclear,False,2025-10-17
+TDC-Q-100813,Surgery,WA,True,False,5,12,True,Annual,Stopped at payment review,False,2025-08-11
+TDC-Q-100814,OB-GYN,TX,False,False,0,0,False,None,Stopped at payment review,True,2025-07-31
+TDC-Q-100815,Anesthesiology,NY,True,False,4,18,False,Annual,Lengthy form,True,2025-04-09
+TDC-Q-100816,OB-GYN,NJ,True,True,5,30,False,None,,True,2025-04-14
+TDC-Q-100817,Surgery,CA,True,False,4,20,True,None,Stopped at underwriting questions,True,2025-09-06
+TDC-Q-100818,Internal Medicine,WA,True,True,6,22,True,Installments,,False,2025-12-10
+TDC-Q-100819,Anesthesiology,NY,True,False,3,10,True,None,Stopped at payment review,False,2025-09-12
+TDC-Q-100820,Pediatrics,TX,True,True,4,24,False,None,,True,2025-08-05
+TDC-Q-100821,Internal Medicine,NY,True,True,3,20,False,Installments,,False,2025-10-29
+TDC-Q-100822,Pediatrics,WA,True,False,7,10,False,None,Coverage confusion,False,2025-12-16
+TDC-Q-100823,Surgery,WA,True,False,5,26,False,Annual,Stopped at payment review,True,2025-12-06
+TDC-Q-100824,Anesthesiology,FL,True,False,4,27,False,None,Stopped at payment review,False,2025-12-17
+TDC-Q-100825,Surgery,NJ,True,False,5,3,False,Installments,Payment options unclear,True,2025-05-01
+TDC-Q-100826,Surgery,NJ,True,True,7,23,False,Annual,,False,2025-02-11
+TDC-Q-100827,Emergency Medicine,MA,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-08-05
+TDC-Q-100828,Anesthesiology,IL,True,True,6,7,False,Installments,,False,2025-08-21
+TDC-Q-100829,Anesthesiology,NY,True,True,7,31,True,Annual,,False,2025-04-13
+TDC-Q-100830,Pediatrics,TX,True,False,2,13,True,None,Stopped at payment review,True,2025-11-01
+TDC-Q-100831,OB-GYN,NJ,False,False,0,0,False,None,Coverage confusion,True,2025-05-14
+TDC-Q-100832,Pediatrics,WA,True,False,4,15,True,Installments,Payment options unclear,True,2025-07-21
+TDC-Q-100833,Pediatrics,FL,False,False,0,0,False,None,Lengthy form,True,2025-10-13
+TDC-Q-100834,Emergency Medicine,FL,True,True,4,13,True,Installments,,False,2025-11-04
+TDC-Q-100835,Internal Medicine,WA,True,True,3,10,True,None,,False,2025-08-21
+TDC-Q-100836,Internal Medicine,FL,False,False,0,0,False,None,Stopped at payment review,True,2025-04-08
+TDC-Q-100837,Anesthesiology,NJ,True,False,5,11,False,Annual,Follow-up required,True,2025-05-25
+TDC-Q-100838,Surgery,MA,True,False,3,4,False,Installments,Premium uncertainty,False,2025-05-08
+TDC-Q-100839,Anesthesiology,NJ,True,False,2,3,False,Annual,Stopped at underwriting questions,False,2025-12-21
+TDC-Q-100840,Anesthesiology,FL,False,False,0,0,False,None,Stopped at payment review,False,2025-12-29
+TDC-Q-100841,Anesthesiology,IL,False,False,0,0,False,None,Lengthy form,True,2025-10-13
+TDC-Q-100842,OB-GYN,FL,True,True,5,25,True,Annual,,False,2025-09-16
+TDC-Q-100843,OB-GYN,MA,False,False,0,0,False,None,Stopped at payment review,False,2025-03-09
+TDC-Q-100844,Surgery,IL,True,False,3,35,False,Installments,Coverage confusion,True,2025-02-15
+TDC-Q-100845,Pediatrics,MA,True,False,3,19,True,Installments,Lengthy form,True,2025-09-13
+TDC-Q-100846,OB-GYN,MA,True,False,4,19,False,None,Payment options unclear,False,2025-03-26
+TDC-Q-100847,Emergency Medicine,NY,True,False,6,31,True,Annual,Premium uncertainty,True,2025-04-28
+TDC-Q-100848,Emergency Medicine,IL,True,True,3,32,False,Annual,,False,2025-01-21
+TDC-Q-100849,OB-GYN,NJ,False,False,0,0,False,None,Coverage confusion,False,2025-02-27
+TDC-Q-100850,OB-GYN,TX,True,True,3,21,True,Annual,,False,2025-10-16
+TDC-Q-100851,Internal Medicine,NY,True,False,5,7,True,Installments,Stopped at payment review,True,2025-06-18
+TDC-Q-100852,Anesthesiology,TX,True,False,5,26,True,Installments,Premium uncertainty,True,2025-02-11
+TDC-Q-100853,Anesthesiology,NJ,False,False,0,0,False,None,Coverage confusion,False,2025-11-01
+TDC-Q-100854,Internal Medicine,NJ,True,False,4,11,True,Annual,Stopped at underwriting questions,False,2025-06-15
+TDC-Q-100855,Internal Medicine,MA,True,False,2,28,False,Annual,Premium uncertainty,False,2025-02-15
+TDC-Q-100856,Surgery,MA,True,True,5,21,True,Annual,,False,2025-09-09
+TDC-Q-100857,Anesthesiology,IL,False,False,0,0,False,None,Stopped at payment review,True,2025-07-03
+TDC-Q-100858,Pediatrics,FL,True,False,5,31,False,Installments,Payment options unclear,False,2025-02-16
+TDC-Q-100859,OB-GYN,NY,False,False,0,0,False,None,Coverage confusion,False,2025-02-17
+TDC-Q-100860,OB-GYN,NJ,True,False,7,17,True,Installments,Follow-up required,True,2025-05-29
+TDC-Q-100861,Emergency Medicine,TX,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-06-03
+TDC-Q-100862,Anesthesiology,IL,True,True,3,30,False,None,,True,2025-10-10
+TDC-Q-100863,Pediatrics,TX,True,True,6,30,False,Annual,,False,2025-12-05
+TDC-Q-100864,OB-GYN,TX,True,False,6,4,True,None,Stopped at payment review,False,2025-04-02
+TDC-Q-100865,Internal Medicine,TX,True,False,5,22,False,None,Stopped at payment review,False,2025-12-10
+TDC-Q-100866,Pediatrics,IL,False,False,0,0,False,None,Payment options unclear,True,2025-04-19
+TDC-Q-100867,Anesthesiology,IL,True,True,7,9,False,None,,True,2025-01-03
+TDC-Q-100868,Internal Medicine,CA,False,False,0,0,False,None,Premium uncertainty,False,2025-08-24
+TDC-Q-100869,Anesthesiology,NJ,False,False,0,0,False,None,Payment options unclear,False,2025-12-20
+TDC-Q-100870,OB-GYN,TX,False,False,0,0,False,None,Premium uncertainty,True,2025-01-08
+TDC-Q-100871,Internal Medicine,FL,True,True,2,16,False,None,,True,2025-11-29
+TDC-Q-100872,Anesthesiology,FL,True,False,2,22,False,Annual,Coverage confusion,False,2025-01-12
+TDC-Q-100873,Surgery,NJ,True,True,5,33,True,Installments,,True,2025-04-14
+TDC-Q-100874,Emergency Medicine,CA,True,False,4,3,True,None,Stopped at underwriting questions,False,2025-08-01
+TDC-Q-100875,Anesthesiology,IL,False,False,0,0,False,None,Lengthy form,False,2025-07-24
+TDC-Q-100876,Pediatrics,NJ,False,False,0,0,False,None,Premium uncertainty,True,2025-09-28
+TDC-Q-100877,Pediatrics,WA,True,False,6,7,False,None,Coverage confusion,False,2025-03-01
+TDC-Q-100878,Pediatrics,WA,False,False,0,0,False,None,Coverage confusion,False,2025-01-11
+TDC-Q-100879,Anesthesiology,FL,True,False,5,25,False,Annual,Follow-up required,True,2025-10-28
+TDC-Q-100880,Anesthesiology,NJ,True,False,3,21,False,Installments,Stopped at underwriting questions,False,2025-08-30
+TDC-Q-100881,Surgery,IL,True,False,7,8,False,Annual,Premium uncertainty,True,2025-03-22
+TDC-Q-100882,Internal Medicine,MA,False,False,0,0,False,None,Coverage confusion,False,2025-05-01
+TDC-Q-100883,Internal Medicine,CA,True,False,4,19,False,None,Premium uncertainty,True,2025-09-15
+TDC-Q-100884,OB-GYN,MA,True,True,2,17,True,None,,True,2025-09-07
+TDC-Q-100885,OB-GYN,CA,True,False,6,20,True,None,Stopped at underwriting questions,True,2025-12-28
+TDC-Q-100886,Emergency Medicine,TX,True,False,2,9,True,None,Lengthy form,True,2025-11-19
+TDC-Q-100887,OB-GYN,NY,True,True,7,21,False,None,,False,2025-02-20
+TDC-Q-100888,OB-GYN,WA,True,False,3,10,True,Installments,Coverage confusion,True,2025-05-06
+TDC-Q-100889,OB-GYN,IL,False,False,0,0,False,None,Follow-up required,True,2025-02-13
+TDC-Q-100890,Anesthesiology,MA,True,False,4,18,True,None,Coverage confusion,True,2025-03-12
+TDC-Q-100891,Emergency Medicine,MA,False,False,0,0,False,None,Coverage confusion,False,2025-01-16
+TDC-Q-100892,Surgery,CA,False,False,0,0,False,None,Stopped at payment review,True,2025-02-13
+TDC-Q-100893,Emergency Medicine,NY,True,False,5,6,False,Annual,Stopped at payment review,True,2025-10-22
+TDC-Q-100894,Anesthesiology,IL,True,False,5,28,False,None,Stopped at payment review,False,2025-06-26
+TDC-Q-100895,Pediatrics,NY,True,False,7,28,False,None,Premium uncertainty,False,2025-12-24
+TDC-Q-100896,Emergency Medicine,FL,True,False,4,8,True,None,Payment options unclear,False,2025-03-06
+TDC-Q-100897,Internal Medicine,IL,True,True,6,24,True,Annual,,True,2025-10-04
+TDC-Q-100898,OB-GYN,MA,True,True,6,10,True,Installments,,False,2025-11-18
+TDC-Q-100899,Internal Medicine,TX,True,True,5,22,True,Installments,,False,2025-05-01
+TDC-Q-100900,OB-GYN,IL,True,False,7,11,False,None,Stopped at payment review,True,2025-02-23
+TDC-Q-100901,Pediatrics,FL,True,False,4,32,True,Annual,Stopped at payment review,False,2025-07-30
+TDC-Q-100902,Internal Medicine,MA,True,True,3,33,True,Installments,,True,2025-07-09
+TDC-Q-100903,Pediatrics,MA,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-10-27
+TDC-Q-100904,Anesthesiology,MA,False,False,0,0,False,None,Coverage confusion,False,2025-08-02
+TDC-Q-100905,Pediatrics,NY,True,True,5,32,True,None,,True,2025-12-22
+TDC-Q-100906,Emergency Medicine,CA,True,False,7,13,False,Annual,Follow-up required,False,2025-02-26
+TDC-Q-100907,Pediatrics,IL,True,False,2,12,True,Installments,Payment options unclear,False,2025-06-05
+TDC-Q-100908,Internal Medicine,NY,True,False,3,29,True,Installments,Payment options unclear,True,2025-04-04
+TDC-Q-100909,Internal Medicine,TX,False,False,0,0,False,None,Follow-up required,False,2025-02-04
+TDC-Q-100910,Emergency Medicine,IL,True,False,6,31,False,Installments,Coverage confusion,True,2025-03-12
+TDC-Q-100911,Emergency Medicine,NJ,False,False,0,0,False,None,Premium uncertainty,False,2025-02-15
+TDC-Q-100912,Emergency Medicine,FL,False,False,0,0,False,None,Coverage confusion,False,2025-10-04
+TDC-Q-100913,Emergency Medicine,IL,True,False,7,8,True,None,Lengthy form,False,2025-10-15
+TDC-Q-100914,Pediatrics,TX,True,False,3,6,True,Installments,Follow-up required,True,2025-03-03
+TDC-Q-100915,OB-GYN,FL,True,True,3,31,True,None,,False,2025-07-25
+TDC-Q-100916,Internal Medicine,WA,True,False,5,14,False,Annual,Stopped at underwriting questions,False,2025-07-15
+TDC-Q-100917,Internal Medicine,TX,True,True,6,13,False,Annual,,True,2025-05-11
+TDC-Q-100918,OB-GYN,MA,True,True,7,13,True,None,,False,2025-04-03
+TDC-Q-100919,Internal Medicine,IL,True,False,5,9,False,Annual,Coverage confusion,False,2025-05-13
+TDC-Q-100920,Internal Medicine,CA,False,False,0,0,False,None,Premium uncertainty,True,2025-11-02
+TDC-Q-100921,Pediatrics,MA,True,False,2,20,True,Installments,Coverage confusion,False,2025-02-03
+TDC-Q-100922,Internal Medicine,MA,False,False,0,0,False,None,Stopped at payment review,True,2025-01-10
+TDC-Q-100923,Pediatrics,TX,True,False,3,11,False,None,Coverage confusion,False,2025-02-12
+TDC-Q-100924,OB-GYN,NY,True,True,3,30,False,Annual,,True,2025-08-26
+TDC-Q-100925,Surgery,CA,True,False,2,33,False,None,Payment options unclear,False,2025-06-29
+TDC-Q-100926,Pediatrics,IL,True,False,2,13,True,Installments,Lengthy form,False,2025-12-24
+TDC-Q-100927,Anesthesiology,IL,True,True,5,16,False,None,,False,2025-11-22
+TDC-Q-100928,Emergency Medicine,IL,True,False,3,23,False,Annual,Coverage confusion,False,2025-01-09
+TDC-Q-100929,Internal Medicine,NJ,True,False,2,3,True,Installments,Follow-up required,False,2025-07-21
+TDC-Q-100930,Anesthesiology,TX,True,False,6,4,False,None,Lengthy form,False,2025-07-12
+TDC-Q-100931,Surgery,CA,True,False,2,32,False,Annual,Coverage confusion,True,2025-04-24
+TDC-Q-100932,Anesthesiology,WA,True,False,3,8,False,None,Premium uncertainty,True,2025-09-10
+TDC-Q-100933,OB-GYN,NJ,True,True,7,16,True,Annual,,False,2025-02-26
+TDC-Q-100934,Pediatrics,NJ,True,False,3,15,True,Annual,Follow-up required,True,2025-02-03
+TDC-Q-100935,Pediatrics,FL,True,False,6,20,True,None,Lengthy form,False,2025-12-15
+TDC-Q-100936,Internal Medicine,MA,False,False,0,0,False,None,Stopped at payment review,True,2025-06-15
+TDC-Q-100937,Emergency Medicine,IL,False,False,0,0,False,None,Lengthy form,False,2025-09-11
+TDC-Q-100938,Internal Medicine,FL,True,False,2,20,False,None,Coverage confusion,False,2025-01-03
+TDC-Q-100939,Surgery,WA,False,False,0,0,False,None,Lengthy form,True,2025-04-26
+TDC-Q-100940,Internal Medicine,FL,False,False,0,0,False,None,Premium uncertainty,True,2025-06-18
+TDC-Q-100941,Anesthesiology,TX,True,True,2,33,False,Annual,,False,2025-05-09
+TDC-Q-100942,Emergency Medicine,FL,True,True,4,6,False,None,,True,2025-02-07
+TDC-Q-100943,Internal Medicine,NJ,False,False,0,0,False,None,Follow-up required,True,2025-02-13
+TDC-Q-100944,Emergency Medicine,WA,True,True,7,7,True,Annual,,False,2025-01-29
+TDC-Q-100945,Anesthesiology,MA,True,False,2,9,True,None,Lengthy form,False,2025-07-15
+TDC-Q-100946,Internal Medicine,MA,False,False,0,0,False,None,Premium uncertainty,True,2025-08-21
+TDC-Q-100947,Emergency Medicine,MA,False,False,0,0,False,None,Follow-up required,True,2025-06-23
+TDC-Q-100948,Pediatrics,WA,True,False,6,15,True,Annual,Lengthy form,True,2025-10-31
+TDC-Q-100949,Surgery,IL,True,False,4,29,False,None,Follow-up required,False,2025-04-06
+TDC-Q-100950,Internal Medicine,CA,True,True,3,22,False,None,,False,2025-06-09
+TDC-Q-100951,Emergency Medicine,IL,True,True,6,24,False,Installments,,True,2025-09-23
+TDC-Q-100952,Surgery,CA,True,True,5,25,True,Annual,,True,2025-02-05
+TDC-Q-100953,Anesthesiology,NJ,True,True,7,32,False,None,,False,2025-11-12
+TDC-Q-100954,OB-GYN,NY,True,False,2,32,True,Installments,Premium uncertainty,True,2025-11-24
+TDC-Q-100955,Surgery,NJ,True,False,6,16,True,Installments,Stopped at payment review,False,2025-07-12
+TDC-Q-100956,Surgery,CA,True,False,4,3,True,Installments,Lengthy form,True,2025-03-14
+TDC-Q-100957,Surgery,WA,True,False,2,4,True,Annual,Payment options unclear,True,2025-04-23
+TDC-Q-100958,Surgery,WA,True,False,6,18,True,Annual,Lengthy form,True,2025-05-15
+TDC-Q-100959,Anesthesiology,NY,True,True,5,10,False,Annual,,False,2025-08-22
+TDC-Q-100960,OB-GYN,NY,True,False,6,30,True,Annual,Premium uncertainty,True,2025-04-08
+TDC-Q-100961,Emergency Medicine,WA,True,False,4,30,True,Annual,Stopped at underwriting questions,True,2025-10-02
+TDC-Q-100962,OB-GYN,FL,True,True,2,20,True,None,,False,2025-04-18
+TDC-Q-100963,Anesthesiology,TX,True,False,3,35,False,None,Stopped at underwriting questions,False,2025-09-13
+TDC-Q-100964,Surgery,WA,False,False,0,0,False,None,Stopped at payment review,False,2025-09-27
+TDC-Q-100965,Anesthesiology,NJ,False,False,0,0,False,None,Coverage confusion,False,2025-10-25
+TDC-Q-100966,Anesthesiology,CA,False,False,0,0,False,None,Premium uncertainty,True,2025-04-14
+TDC-Q-100967,Surgery,MA,False,False,0,0,False,None,Premium uncertainty,False,2025-08-06
+TDC-Q-100968,Pediatrics,NY,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-05-11
+TDC-Q-100969,Internal Medicine,IL,True,True,5,25,True,None,,True,2025-08-27
+TDC-Q-100970,Emergency Medicine,NJ,True,False,5,29,False,Installments,Payment options unclear,False,2025-07-15
+TDC-Q-100971,Emergency Medicine,FL,True,True,4,7,False,Annual,,False,2025-09-14
+TDC-Q-100972,Surgery,TX,True,False,2,7,False,Annual,Follow-up required,True,2025-06-20
+TDC-Q-100973,OB-GYN,IL,True,False,4,20,True,None,Follow-up required,True,2025-10-06
+TDC-Q-100974,OB-GYN,IL,True,True,4,28,False,None,,True,2025-08-30
+TDC-Q-100975,Surgery,FL,True,False,7,16,False,Annual,Follow-up required,False,2025-08-25
+TDC-Q-100976,OB-GYN,FL,True,True,5,29,True,Installments,,False,2025-10-13
+TDC-Q-100977,Surgery,NY,True,False,4,3,False,None,Stopped at underwriting questions,False,2025-06-23
+TDC-Q-100978,Emergency Medicine,MA,True,False,7,22,False,None,Lengthy form,True,2025-03-13
+TDC-Q-100979,Pediatrics,MA,True,False,5,16,False,Annual,Follow-up required,False,2025-04-07
+TDC-Q-100980,Internal Medicine,WA,False,False,0,0,False,None,Follow-up required,False,2025-11-24
+TDC-Q-100981,Surgery,TX,True,True,7,14,True,None,,False,2025-01-14
+TDC-Q-100982,Internal Medicine,MA,True,True,4,16,True,Installments,,True,2025-08-21
+TDC-Q-100983,Pediatrics,CA,True,False,3,23,False,Installments,Premium uncertainty,True,2025-03-08
+TDC-Q-100984,Emergency Medicine,TX,False,False,0,0,False,None,Coverage confusion,True,2025-03-08
+TDC-Q-100985,Emergency Medicine,NJ,True,False,3,22,True,None,Stopped at payment review,False,2025-05-22
+TDC-Q-100986,Surgery,NJ,True,True,2,28,True,None,,False,2025-10-19
+TDC-Q-100987,Emergency Medicine,NJ,False,False,0,0,False,None,Follow-up required,True,2025-02-16
+TDC-Q-100988,Emergency Medicine,WA,True,False,7,22,False,None,Stopped at underwriting questions,True,2025-08-01
+TDC-Q-100989,Pediatrics,MA,True,True,5,27,True,None,,True,2025-07-21
+TDC-Q-100990,Surgery,IL,True,True,7,21,True,None,,True,2025-09-10
+TDC-Q-100991,Pediatrics,TX,False,False,0,0,False,None,Payment options unclear,True,2025-02-23
+TDC-Q-100992,Emergency Medicine,NY,True,False,4,16,True,Installments,Lengthy form,True,2025-11-24
+TDC-Q-100993,Emergency Medicine,WA,False,False,0,0,False,None,Stopped at payment review,False,2025-04-10
+TDC-Q-100994,Internal Medicine,CA,False,False,0,0,False,None,Payment options unclear,True,2025-12-30
+TDC-Q-100995,Anesthesiology,NJ,True,False,5,32,True,Annual,Follow-up required,True,2026-01-01
+TDC-Q-100996,Surgery,NJ,False,False,0,0,False,None,Stopped at underwriting questions,False,2025-03-24
+TDC-Q-100997,Pediatrics,TX,True,True,3,21,True,None,,False,2025-03-28
+TDC-Q-100998,Internal Medicine,IL,True,False,3,31,False,Annual,Premium uncertainty,True,2025-12-12
+TDC-Q-100999,Anesthesiology,CA,True,False,7,9,False,None,Payment options unclear,False,2025-01-27
+TDC-Q-101000,Emergency Medicine,FL,True,True,3,26,True,Annual,,True,2025-01-09
